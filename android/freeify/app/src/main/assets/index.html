@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https:; connect-src 'self'; worker-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'">
+<title>freeify</title><link rel="stylesheet" href="style.css">
+</head><body>
+<div id="shell">
+<header><button class="brand" data-act="home" aria-label="freeify home"><svg viewBox="0 0 64 64" fill="none"><path fill="#ff5338" d="M9 10Q9 1 17 5L58 28Q65 32 58 36L17 59Q9 64 9 55V45L33 31H9Z"/><path fill="#ff9463" d="M9 10Q9 1 17 5L40 18L17 31H9Z"/><path fill="#fff" d="M9 31L22 23H38L25 31Z"/></svg>freeify</button><div class="spacer"></div><div id="toolbar"></div></header>
+<main id="page"><div class="loader"><div class="spin"></div>Opening channels…</div></main>
+<nav id="nav" aria-label="Main navigation"></nav></div>
+<div id="watch" hidden>
+<section id="screen" aria-label="Video player">
+<div id="osd">
+<div class="topctrl"><button data-act="back" id="pback" aria-label="Back"></button><b id="now"></b><div class="spacer"></div><button data-act="savecurrent" aria-label="Save" id="psave"></button></div>
+<div class="midctrl"><button data-act="prev" id="prev" aria-label="Previous channel"></button><button data-act="toggle" id="toggle" aria-label="Play or pause"></button><button data-act="next" id="next" aria-label="Next channel"></button></div>
+<div class="bottomctrl"><button data-act="edge" class="live" id="jump">LIVE</button><span id="pdetail"></span><div class="spacer"></div><button data-act="settings" aria-label="Player settings" id="gear"></button><button data-act="fullscreen" aria-label="Full screen" id="expand"></button></div>
+</div>
+<div id="problem" hidden></div>
+</section>
+<div id="below"><div id="playerInfo"></div><div id="quick" class="rail"></div>
+<div id="queuehead"><h2 id="listtitle">Channels</h2><span class="spacer"></span><button id="browse" data-act="switch"></button></div>
+<div id="queue" class="rail"></div>
+<div id="stat"></div>
+</div></div>
+<div id="shade" hidden><section role="dialog" aria-modal="true" aria-labelledby="dialogTitle" id="sheet"></section></div>
+<div id="toast" role="status"></div>
+<script src="catalog.js"></script><script src="app.js"></script></body></html>

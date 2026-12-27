@@ -1,0 +1,16 @@
+.gradle/
+local.properties
+**/build/
+.idea/
+*.iml
+*.jks
+*.keystore
+*.apk
+*.idsig
+
+# Restored by restore_assets.py from the pinned source release
+app/src/main/assets/index.m3u
+app/src/main/assets/logos/
+app/src/main/assets/art/
+app/src/main/assets/plus.ttf
+gradle/wrapper/gradle-wrapper.jar
