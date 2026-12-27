@@ -1,0 +1,14 @@
+.godot/
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.ipa
+*.aab
+*.pck
+__pycache__/
+
+# Built or fetched locally
+/art/pbr/*.jpg
+/audio/*.wav
+/audio/*.ogg
