@@ -1,0 +1,60 @@
+# Lohit Studios
+
+I build Android apps, games and bilingual tools in Telugu and English. This repository collects 12 projects. Each folder has its own source, setup guide and dependencies.
+
+[Visit my portfolio](https://lohit.daintytrillium128.chatgpt.site) · [Try freeify on Android](https://lohit.daintytrillium128.chatgpt.site/projects/freeify) · [Play Vows in your browser](https://lohit.daintytrillium128.chatgpt.site/play/vows) · [Run the checks](#local-checks)
+
+| [Driftline 2.0](games/driftline) | [Breaktide Overdrive](games/breaktide-overdrive) |
+| --- | --- |
+| [![Driftline at sunset on the streets of Port Azul](docs/driftline.jpg)](games/driftline) | [![Breaktide demolition gameplay with the grappling hook](docs/breaktide.jpg)](games/breaktide-overdrive) |
+| Explore three islands and follow a pirate radio signal across ten missions. | Pull a wall from a tower, throw it through a moving ring and watch the structure collapse. |
+
+## Android
+
+| Project | What to try | Built with |
+| --- | --- | --- |
+| [freeify](android/freeify) | Switch live channels with a swipe, try Data Saver and filter the guide for Telugu. | Java, Media3, JavaScript |
+| [Glide](android/glide) | Launch an app in Telugu or English and preview screen actions. The local language model is optional. | Java, C++, JNI |
+| [Freefall Flow](android/freefall-flow) | Explore voice input, the quick launcher and a dry run of an accessibility task. [Upstream credits](android/freefall-flow/NOTICE.md) | Kotlin, Java |
+
+**freeify downloads** · [Signed APK](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=freeify&file=2a28f92d-a826-431c-97e2-254e147b9839) · [Complete Android Studio ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=freeify&file=6c4d46eb-a2b7-4847-9b38-4cab4d5d761e)
+
+freeify uses the [IPTV-org directory](https://github.com/iptv-org/iptv). Channel availability and quality depend on the provider and region. Plus is a local subscription experiment. It does not collect payments.
+
+## Games
+
+| Project | Inside the source | Start here |
+| --- | --- | --- |
+| [Driftline](games/driftline) | Godot 4.8, GDScript, vehicle physics, missions and shaders | [Restore textures and synthesize audio](games/driftline#build-from-this-repository) |
+| [Breaktide Overdrive](games/breaktide-overdrive) | C++17, OpenGL ES, Android NDK and procedural destruction | [Run headless gameplay tests](games/breaktide-overdrive#start-with-the-source) |
+| [Vows.exe](games/vows) | Three.js, nine story tasks and a Python builder for one offline HTML file | [Play online](https://lohit.daintytrillium128.chatgpt.site/play/vows) |
+| [Trench Run](games/trench-run) | Canvas, touch controls, service worker and local high scores | [Serve the game locally](games/trench-run#trench-run) |
+
+## Web, AI and automation
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Wavehop](web/wavehop) | One-to-one video calls for adults with room links, random matching and reporting | WebRTC, TypeScript, D1 |
+| [RRB Practice](web/rrb-practice) | Try [three sample railway exam questions](https://rrb-practice-50-telugu.daintytrillium128.chatgpt.site) with worked solutions in Telugu and English | React, TypeScript, Drizzle |
+| [Portfolio Lab](web/portfolio-lab) | Simulate pinch-to-volume control and sensor warnings or try a bilingual command panel | React, SVG, Vite |
+| [Lohit AI](ai/lohit-ai) | Train an English and Telugu classifier on a small synthetic dataset and inspect every held-out prediction | Python, scikit-learn |
+| [YouTube review queue](automation/youtube-review) | Preview a video and require an explicit decision before each upload | Google Apps Script, Python |
+
+## Local checks
+
+Use a Linux shell with Python 3.10+, Node 24, JDK 21 and a C++17 compiler. Start in the directory where you want to clone the repository.
+
+```sh
+git clone https://github.com/Lohit794/Lohit.git
+cd Lohit
+python3 android/freeify/restore_assets.py
+python3 tools/check.py
+```
+
+The optional restore step downloads and verifies the freeify source release. Without it, the runner skips the catalog check. The remaining checks cover Glide and Freefall launcher logic, simulated YouTube approvals, Breaktide game logic, Trench Run syntax and the Vows build. No live account or phone is required. The web apps, Driftline and Lohit AI have their own setup and test commands.
+
+## Source and privacy
+
+The projects are independent. Build each from its own directory. Some project guides describe separately distributed release builds. Keep your own signing files, API keys, OAuth tokens and local databases outside version control. Review accessibility permissions before using device controls.
+
+Third-party libraries, fonts and other assets retain their respective licenses. See each project’s notices and credits.
