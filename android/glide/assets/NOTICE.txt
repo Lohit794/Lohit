@@ -1,0 +1,6 @@
+Independent Android app developed for Lohit. Glide does not connect to Skydive, Joyride or OpenAI. It contains no Joyride code or assets.
+
+Inference uses llama.cpp b9000 by the ggml authors, under the MIT license. The full build also includes Qwen3-0.6B, Q4_K_M GGUF quantization by Unsloth, under Apache 2.0. Model weights are unchanged. The light build lets the user import that same file locally.
+https://github.com/ggml-org/llama.cpp/tree/b9000
+https://huggingface.co/Qwen/Qwen3-0.6B
+https://huggingface.co/unsloth/Qwen3-0.6B-GGUF

@@ -1,0 +1,6 @@
+build/
+*.p12
+*.pass
+*.gguf
+*.apk
+*.apk.idsig

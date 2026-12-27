@@ -1,0 +1,18 @@
+<resources>
+    <string name="service">Glide lets you control visible apps by voice or text. During a session it can read on-screen text and controls, tap, scroll and enter text when you ask. Screen text is processed on this phone. Android handles spoken input separately. Stop from the floating control at any time.</string>
+    <string name="summary">Read and control visible apps with Glide</string>
+    <style name="Theme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#225445</item>
+        <item name="android:windowBackground">#F4F6F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="Floating" parent="android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorAccent">#165242</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowMinWidthMajor">86%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+    </style>
+</resources>

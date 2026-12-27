@@ -1,0 +1,2 @@
+This application includes the Kotlin standard library by JetBrains s.r.o. and Kotlin contributors, distributed under the Apache License 2.0. See Apache-2.0.txt.
+https://github.com/JetBrains/kotlin
