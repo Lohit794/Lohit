@@ -1,0 +1,13 @@
+build/
+*.keystore
+*.p12
+*.pass
+*.jks
+*.idsig
+*.apk
+*.mp4
+
+# Generated from the source tools
+/assets/*.bt
+/assets/types.bin
+/node_modules/

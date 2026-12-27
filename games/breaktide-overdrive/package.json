@@ -1,0 +1,13 @@
+{
+  "name": "breaktide-art-tools",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": { "art": "bash tools/art.sh" },
+  "dependencies": {
+    "sharp": "0.35.6",
+    "@napi-rs/canvas": "0.1.100",
+    "@expo-google-fonts/barlow-condensed": "^0.4.0",
+    "@expo-google-fonts/dm-mono": "^0.4.0",
+    "@expo-google-fonts/space-grotesk": "^0.4.0"
+  }
+}

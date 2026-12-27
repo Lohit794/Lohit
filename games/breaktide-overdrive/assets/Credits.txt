@@ -1,0 +1,48 @@
+BREAKTIDE ULTRA  /  Environment credits
+
+The following assets were obtained from Poly Haven under CC0 1.0.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Sky panoramas
+-------------
+Sunflowers Pure Sky — Sergej Majboroda and Jarod Guest
+https://polyhaven.com/a/sunflowers_puresky
+
+Evening Road 01 Pure Sky — Sergej Majboroda and Jarod Guest
+https://polyhaven.com/a/evening_road_01_puresky
+
+Dikhololo Night — Greg Zaal
+https://polyhaven.com/a/dikhololo_night
+
+Materials
+---------
+Asphalt 01 — Charlotte Baglioni and Dario Barresi
+https://polyhaven.com/a/asphalt_01
+
+Concrete Wall 007 — Charlotte Baglioni, Dario Barresi and Rico Cilliers
+https://polyhaven.com/a/concrete_wall_007
+
+Precast Concrete Wall — Dimitrios Savva
+https://polyhaven.com/a/precast_concrete_wall
+
+Metal Plate 02 — Rob Tuytel
+https://polyhaven.com/a/metal_plate_02
+
+Worn Asphalt — Amal Kumar
+https://polyhaven.com/a/worn_asphalt
+
+This project tone maps the upper hemispheres of the sky images, grades their
+colours in the shaders, and combines surface normals, albedo, occlusion and
+roughness into its own texture arrays. The level layouts, signs, geometry,
+interface, sound design and effects were created for Breaktide.
+
+Typography
+----------
+Barlow Condensed, DM Mono and Space Grotesk are used for the menus, signs,
+and app icon. See the accompanying OFL notices for copyright and licence terms.
+
+Android
+-------
+See Android-NOTICE.txt, Apache-2.0.txt and NDK-Notices.txt for the Android
+runtime and toolchain notices.
