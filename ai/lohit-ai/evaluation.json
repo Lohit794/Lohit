@@ -1,0 +1,67 @@
+{
+  "training_examples": 36,
+  "held_out_examples": 12,
+  "accuracy": 0.6666666666666666,
+  "results": [
+    {
+      "text": "hey assistant",
+      "expected": "greeting",
+      "predicted": "greeting"
+    },
+    {
+      "text": "హాయ్",
+      "expected": "greeting",
+      "predicted": "chat"
+    },
+    {
+      "text": "calculate percentage",
+      "expected": "math",
+      "predicted": "math"
+    },
+    {
+      "text": "శాతం లెక్కించు",
+      "expected": "math",
+      "predicted": "math"
+    },
+    {
+      "text": "find current information",
+      "expected": "web",
+      "predicted": "math"
+    },
+    {
+      "text": "ఆన్‌లైన్ లో వెతుకు",
+      "expected": "web",
+      "predicted": "web"
+    },
+    {
+      "text": "open phone app",
+      "expected": "device",
+      "predicted": "device"
+    },
+    {
+      "text": "యాప్ తెరువు",
+      "expected": "device",
+      "predicted": "device"
+    },
+    {
+      "text": "store this information",
+      "expected": "memory",
+      "predicted": "math"
+    },
+    {
+      "text": "సమాచారం దాచు",
+      "expected": "memory",
+      "predicted": "greeting"
+    },
+    {
+      "text": "tell me about history",
+      "expected": "chat",
+      "predicted": "chat"
+    },
+    {
+      "text": "చరిత్ర చెప్పు",
+      "expected": "chat",
+      "predicted": "chat"
+    }
+  ]
+}

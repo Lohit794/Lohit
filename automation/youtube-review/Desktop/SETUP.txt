@@ -1,0 +1,51 @@
+OPTION B   /   GOOGLE CLOUD DESKTOP
+@Lohit.Officiall  •  Windows, macOS or Linux  •  Python 3.10+
+Use one method per video. The desktop and Gmail queues have separate receipts.
+
+Choose this for larger files or to avoid Gmail and Drive access. Your browser shows the preview locally. Only the signed-in user's YouTube read and upload permissions are requested. The program uses Google OAuth and checks the channel ID. Never send a client secret, code, token or password to anyone. The files in this kit do not contain credentials.
+
+1. Use https://console.cloud.google.com/projectcreate with the channel's Google account. Choose an existing suitable project or create YouTube-Auto-Upload. In that project enable YouTube Data API v3 at https://console.cloud.google.com/apis/library/youtube.googleapis.com . No API key or billing setup is used by this program.
+
+2. Open https://console.cloud.google.com/auth/overview . In Google Auth Platform fill in the app name, support email and developer contact information. For a personal Gmail account, choose External. While the app is in Testing, add your channel's exact Google login under Audience → Test users. On Data Access, use only YouTube read-only and upload. If the account belongs to an organization, its admin may limit access.
+
+3. At https://console.cloud.google.com/auth/clients choose Create client → Desktop app. Download the JSON into your own user profile. Rename the file client_secret.json. Keep it outside this kit, public repositories, shared folders and chat. The program uses the official Google browser login with a temporary loopback callback. A Web application client or a service account will not work here.
+
+4. Open a terminal in this Desktop folder and run the matching block. The last command prints the private directory that should contain client_secret.json.
+
+Windows
+  py -3 -m venv .venv
+  .venv\Scripts\python.exe -m pip install -r requirements.txt
+  .venv\Scripts\python.exe review.py
+
+macOS or Linux
+  python3 -m venv .venv
+  .venv/bin/python -m pip install -r requirements.txt
+  .venv/bin/python review.py
+
+5. Move the downloaded client file to the printed path. Open your browser to sign in when prompted. Do not enter your Google password anywhere except Google's own account sign-in. Choose the account for @Lohit.Officiall. Review all permissions. The first run checks the channel ID before asking for any video decision.
+
+Windows
+  .venv\Scripts\python.exe review.py --watch
+
+macOS or Linux
+  .venv/bin/python review.py --watch
+
+6. Save a complete MP4 to the Ready folder shown in step 4. If you want a custom title, description and tags, put a matching JSON file there first, using the same name as the MP4 without its extension. For example, use Clip.json and Clip.mp4. See metadata-example.json. Only those four keys are allowed. You can also run review.py with one quoted MP4 path instead of --watch. The input folder is reserved for Telugu videos.
+
+7. A one-use preview opens on this computer. Watch the exact file, read the title and description, type Allow and click Send reply. A different response cancels. Closing the tab leaves the current video waiting until the one-hour deadline. Ctrl+C stops the watcher. A computer must stay on and awake with the watcher open. If a preview does not open, set a default desktop browser and restart. A temporary copy needs as much space as the MP4.
+
+8. The program only requests PRIVATE uploads and disables subscriber notifications. Check the Studio link in the terminal for processing and policy checks. Set audience, AI disclosures and licensing before publishing. An unaudited API project may be limited to private uploads. If locked, use YouTube's official API compliance process or upload the original manually in Studio after review.
+
+Safety and recovery
+• A changed file or metadata cancels the upload. Do not edit the queue during upload. Each attempted file hash gets a .receipt under your private profile folder. A timeout can mean YouTube received the video. Check Studio before any manual retry. Never bypass this by changing the file just to trigger a retry.
+• If sign-in returns 403 access_denied, verify the account, test users, YouTube API and organization policy. Testing-mode refresh tokens for these scopes generally expire after seven days. Reconnect if prompted. On supported OS keychains only the refresh token is saved there. Otherwise sign-in lasts for this session. Keep your profile and computer private.
+• To disconnect, stop the process, revoke its Google connection at https://myaccount.google.com/connections and remove its keychain entry and client file when you no longer need them. The program does not manage public visibility or delete videos.
+• Data stays on this computer until you approve. OAuth calls and the channel check use Google services. Never expose the preview port on the network. Use a personal device without untrusted local users, extensions or processes.
+
+Official references
+https://developers.google.com/youtube/v3/guides/uploading_a_video
+https://developers.google.com/youtube/data/reference/rest/v3/videos/insert
+https://developers.google.com/youtube/data/determine_quota_cost
+https://developers.google.com/identity/protocols/oauth2/native-app
+https://developers.google.com/identity/protocols/oauth2#expiration
+https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits
