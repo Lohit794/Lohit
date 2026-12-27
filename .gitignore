@@ -1,0 +1,55 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.mobileprovision
+credentials.json
+client_secret*.json
+token.json
+secrets.properties
+key.properties
+
+# Android, Gradle, IDEs
+.gradle/
+.idea/
+*.iml
+**/build/
+.cxx/
+*.apk
+*.aab
+*.apks
+captures/
+
+# Local tooling and generated files
+.DS_Store
+Thumbs.db
+__pycache__/
+.pytest_cache/
+.venv/
+*.py[cod]
+node_modules/
+*.log
+
+# Local data, device traces and optional models
+*.pass
+*.idsig
+*.gguf
+*.joblib
+**/notes.txt
+**/client*.json
+**/credentials*.json
+**/token*.json
+**/.dev.vars
+**/.wrangler/
+**/.godot/
+**/.next/
+**/dist/
+*.sqlite
+*.sqlite3
+games/vows/Vows-Game.html
