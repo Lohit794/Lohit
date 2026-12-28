@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.lohit.ai" android:versionCode="101" android:versionName="1.0">
+<uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<queries><intent><action android:name="android.speech.action.RECOGNIZE_SPEECH"/></intent><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+<application android:label="Lohit AI" android:icon="@drawable/launcher" android:theme="@style/AppTheme" android:allowBackup="false" android:usesCleartextTraffic="false" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:enableOnBackInvokedCallback="false">
+<activity android:name=".Main" android:exported="true" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|uiMode">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>

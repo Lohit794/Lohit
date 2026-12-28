@@ -1,5 +1,7 @@
 # Lohit AI
 
+Looking for the app? [Lohit AI for Android](../../android/lohit-ai) includes offline Qwen3 chat, an eight-intent classifier and optional image and video tools.
+
 A CPU-based experiment in routing English and Telugu text to six intents. A scikit-learn pipeline pairs character n-grams with logistic regression. The included synthetic dataset has 36 training prompts and 12 held-out prompts. The run in [evaluation.json](evaluation.json) assigned the expected label to 8 of the 12. This small test does not measure general conversational ability.
 
 ## Run locally

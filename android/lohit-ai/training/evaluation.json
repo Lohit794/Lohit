@@ -1,0 +1,167 @@
+{
+  "training": 192,
+  "test": 32,
+  "accuracy": 1.0,
+  "samples": [
+    [
+      "hello my friend",
+      "greeting",
+      "greeting"
+    ],
+    [
+      "hey there Lohit",
+      "greeting",
+      "greeting"
+    ],
+    [
+      "నమస్కారం లోహిత్",
+      "greeting",
+      "greeting"
+    ],
+    [
+      "హాయ్ మిత్రమా",
+      "greeting",
+      "greeting"
+    ],
+    [
+      "calculate 99 divided by 3",
+      "math",
+      "math"
+    ],
+    [
+      "26 percent of 90",
+      "math",
+      "math"
+    ],
+    [
+      "32 శాతం లెక్కించు",
+      "math",
+      "math"
+    ],
+    [
+      "రెండు అంకెల లెక్క చేయి",
+      "math",
+      "math"
+    ],
+    [
+      "search online for pens",
+      "web",
+      "web"
+    ],
+    [
+      "web search for tickets",
+      "web",
+      "web"
+    ],
+    [
+      "క్రికెట్ వార్తలు",
+      "web",
+      "web"
+    ],
+    [
+      "వాతావరణం వెతుకు",
+      "web",
+      "web"
+    ],
+    [
+      "launch the camera",
+      "device",
+      "device"
+    ],
+    [
+      "show bluetooth settings",
+      "device",
+      "device"
+    ],
+    [
+      "కెమెరా తెరుచుకో",
+      "device",
+      "device"
+    ],
+    [
+      "వైఫై సెట్టింగ్స్ తెరువు",
+      "device",
+      "device"
+    ],
+    [
+      "remember my birthday",
+      "memory",
+      "memory"
+    ],
+    [
+      "can I see my notes",
+      "memory",
+      "memory"
+    ],
+    [
+      "నా పుట్టిన రోజు గుర్తుంచుకో",
+      "memory",
+      "memory"
+    ],
+    [
+      "నోట్స్ సేవ్ చేయి",
+      "memory",
+      "memory"
+    ],
+    [
+      "write an essay",
+      "chat",
+      "chat"
+    ],
+    [
+      "explain radio communication",
+      "chat",
+      "chat"
+    ],
+    [
+      "ఒక కథ చెప్పు",
+      "chat",
+      "chat"
+    ],
+    [
+      "గురుత్వాకర్షణ వివరించు",
+      "chat",
+      "chat"
+    ],
+    [
+      "create a video of a horse",
+      "video",
+      "video"
+    ],
+    [
+      "generate a cinematic clip",
+      "video",
+      "video"
+    ],
+    [
+      "వర్షం వీడియో చేయి",
+      "video",
+      "video"
+    ],
+    [
+      "ఒక వీడియో సృష్టించు",
+      "video",
+      "video"
+    ],
+    [
+      "draw a picture of a person",
+      "image",
+      "image"
+    ],
+    [
+      "generate an image of a castle",
+      "image",
+      "image"
+    ],
+    [
+      "పూల బొమ్మ గీయి",
+      "image",
+      "image"
+    ],
+    [
+      "నాకు ఫోటో కావాలి",
+      "image",
+      "image"
+    ]
+  ]
+}
