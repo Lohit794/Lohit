@@ -12,6 +12,7 @@ def run(folder, *args, **kwargs):
     subprocess.run(args, cwd=ROOT / folder, check=True, **kwargs)
 
 def main():
+    run("android/scout", "node", "test/search.cjs")
     run("android/glide", "bash", "check.sh")
     run("android/freefall-flow", "bash", "tests/quick-checks.sh")
     run("automation/youtube-review", "node", "Tests/check.cjs")
