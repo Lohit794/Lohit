@@ -1,6 +1,6 @@
 # Lohit Studios
 
-I build Android apps, games and bilingual tools in Telugu and English. This repository collects 13 projects. Each folder has its own source, setup guide and dependencies.
+I build Android apps, games and bilingual tools in Telugu and English. This repository collects 14 projects. Each folder has its own source, setup guide and dependencies.
 
 [Visit my portfolio](https://lohit.daintytrillium128.chatgpt.site) · [Try freeify on Android](https://lohit.daintytrillium128.chatgpt.site/projects/freeify) · [Play Vows in your browser](https://lohit.daintytrillium128.chatgpt.site/play/vows) · [Run the checks](#local-checks)
 
@@ -13,10 +13,13 @@ I build Android apps, games and bilingual tools in Telugu and English. This repo
 
 | Project | What to try | Built with |
 | --- | --- | --- |
+| [JobBell](android/jobbell) | Track Indian job and exam deadlines, set reminders and ask questions offline in English or Telugu. | Java, JavaScript, Python |
 | [Lohit AI](android/lohit-ai) | Chat offline with Qwen3, save notes and try English or Telugu voice input. Optional image and video generation uses Agnes. | Java, C++, JavaScript, Python |
 | [freeify](android/freeify) | Switch live channels with a swipe, try Data Saver and filter the guide for Telugu. | Java, Media3, JavaScript |
 | [Glide](android/glide) | Launch an app in Telugu or English and preview screen actions. The local language model is optional. | Java, C++, JNI |
 | [Freefall Flow](android/freefall-flow) | Explore voice input, the quick launcher and a dry run of an accessibility task. [Upstream credits](android/freefall-flow/NOTICE.md) | Kotlin, Java |
+
+**JobBell 1.0** · [Signed APK](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=jobbell&file=0832eacb-ffb9-49d0-873c-894bc6663dd9) · [Source ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=jobbell&file=57583ee6-26c8-49f8-9d31-64b2ec4eae0a) · [Project page](https://lohit.daintytrillium128.chatgpt.site/projects/jobbell)
 
 **Lohit AI 1.0** · [Signed APK · 399.4 MB](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=lohit-ai&file=4a25952c-9d57-4a20-9b84-b19791808ba7) · [Source ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=lohit-ai&file=6ff1e307-5dc4-49b3-a200-2c916931f5cc) · [Project page](https://lohit.daintytrillium128.chatgpt.site/projects/lohit-ai)
 
