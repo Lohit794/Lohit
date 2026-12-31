@@ -1,0 +1,2498 @@
+[
+ {
+  "id": "creation",
+  "book": 0,
+  "chapter": 1,
+  "end": 1,
+  "te": "సృష్టి",
+  "en": "The Creation",
+  "poster": "art/1.webp",
+  "frames": [
+   [
+    "art/51.webp",
+    "చీకటితో నిండిన జలాలపై దేవుడు “వెలుగు కమ్మని” పలికాడు.",
+    "Over the dark waters, God spoke. “Let there be light.”"
+   ],
+   [
+    "art/52.webp",
+    "దేవుడు ఆకాశాన్ని చేశాడు. నీటిని ఒకచోట చేర్చి సముద్రాలు అని పిలిచాడు.",
+    "God made the sky and gathered the waters into seas."
+   ],
+   [
+    "art/53.webp",
+    "నేల కనిపించింది. మొక్కలు మొలిచాయి. చెట్లు పండ్లతో నిండాయి.",
+    "Dry land appeared. Green shoots grew, and trees filled with fruit."
+   ],
+   [
+    "art/54.webp",
+    "పగలు సూర్యుడు వెలిగాడు. రాత్రి ఆకాశంలో చంద్రుడు, నక్షత్రాలు మెరిశాయి.",
+    "The sun lit the day. The moon and stars shone through the night."
+   ],
+   [
+    "art/55.webp",
+    "జలాలు జీవులతో నిండాయి. ఆకాశంలో పక్షులు ఎగిరాయి.",
+    "The seas swam with life, and wings filled the wide, blue sky."
+   ],
+   [
+    "art/1.webp",
+    "దేవుడు జంతువులనూ మనుషులనూ చేశాడు. తాను చేసినదంతా ఎంతో బాగుంది.",
+    "God made the animals and people. He saw that it was all very good."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "garden",
+  "book": 0,
+  "chapter": 2,
+  "end": 5,
+  "te": "తోటలో తీసుకున్న నిర్ణయం",
+  "en": "The Garden and the Choice",
+  "poster": "art/2.webp",
+  "frames": [
+   [
+    "art/1.webp",
+    "ఏడో రోజున దేవుడు తన పని ముగించి విశ్రాంతి తీసుకున్నాడు.",
+    "On the seventh day, God rested from the work of creation."
+   ],
+   [
+    "art/2.webp",
+    "తోటకు ఒక నది నీరందించింది. తోటను చూసుకోవడానికి దేవుడు మనిషిని ఉంచాడు.",
+    "A river watered the garden where God put the man to care for it."
+   ],
+   [
+    "art/3.webp",
+    "సర్పం దేవుని మాటను ప్రశ్నించింది. స్త్రీ, పురుషుడు ఆ పండును తిన్నారు.",
+    "A serpent questioned God’s command. The woman and man ate the fruit."
+   ],
+   [
+    "art/53.webp",
+    "వారు తోటను విడిచారు. ఇక ఆహారం కోసం నేలను కష్టపడి సాగు చేయాలి.",
+    "They left the garden. Now growing food would mean hard work."
+   ],
+   [
+    "art/4.webp",
+    "కయీను రైతు. హేబెలు గొర్రెల కాపరి. కోపంతో కయీను తన తమ్ముడి ప్రాణం తీశాడు.",
+    "Cain worked the ground. Abel kept sheep. In anger, Cain took his brother’s life."
+   ],
+   [
+    "art/5.webp",
+    "ఎన్నో తరాలు గడిచాయి. ఒక రోజు నోవహు పుట్టాడు.",
+    "The family grew through many generations. One day, a child named Noah was born."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "ark",
+  "book": 0,
+  "chapter": 6,
+  "end": 9,
+  "te": "నోవహు, ఇంద్రధనుస్సు",
+  "en": "Noah and the Rainbow",
+  "poster": "art/9.webp",
+  "frames": [
+   [
+    "art/6.webp",
+    "లోపల గదులున్న పెద్ద ఓడను కట్టమని దేవుడు నోవహుకు చెప్పాడు.",
+    "God told Noah to build an ark with rooms inside."
+   ],
+   [
+    "art/7.webp",
+    "జంతువులు జంటలుగా వచ్చాయి. కుటుంబమంతా ఓడ ఎక్కాక వాన మొదలైంది.",
+    "Animals came in pairs. Noah’s family went inside, and the rain began."
+   ],
+   [
+    "art/52.webp",
+    "నీళ్లు కొండలను ముంచాయి. అప్పుడు దేవుడు గాలి వీచేలా చేశాడు.",
+    "The water rose higher than the hills. Then God sent a wind."
+   ],
+   [
+    "art/8.webp",
+    "ఒక సాయంత్రం పావురం తిరిగి వచ్చింది. దాని ముక్కులో తాజా ఒలీవ ఆకు ఉంది!",
+    "One evening, a dove came back with a fresh olive leaf!"
+   ],
+   [
+    "art/53.webp",
+    "నేల ఆరిపోయింది. కుటుంబమంతా జంతువులతో కలిసి బయటకు వచ్చారు.",
+    "The ground dried. The family and animals could go outside again."
+   ],
+   [
+    "art/9.webp",
+    "ఆకాశంలో ఇంద్రధనుస్సు కనిపించింది. అది దేవుడు జీవులన్నిటికీ ఇచ్చిన మాటకు గుర్తు.",
+    "A rainbow marked God’s promise to every living creature."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "stars",
+  "book": 0,
+  "chapter": 10,
+  "end": 15,
+  "te": "ఆకాశంలోని నక్షత్రాలు",
+  "en": "As Many as the Stars",
+  "poster": "art/15.webp",
+  "frames": [
+   [
+    "art/10.webp",
+    "నోవహు కుటుంబం పెరిగింది. వారి సంతానం అనేక చోట్ల స్థిరపడింది.",
+    "Noah’s family grew. Their descendants settled in many lands."
+   ],
+   [
+    "art/11.webp",
+    "బాబెలులో ప్రజలు గోపురం కట్టారు. ఒకరి మాట మరొకరికి అర్థం కాక పని ఆగింది.",
+    "At Babel, people built a tower until they could no longer understand each other."
+   ],
+   [
+    "art/12.webp",
+    "దేవుని పిలుపు విని అబ్రాము శారయితో, లోతుతో కలిసి బయలుదేరాడు.",
+    "God called Abram to leave home. He set out with Sarai and Lot."
+   ],
+   [
+    "art/13.webp",
+    "మందలకు చోటు చాలలేదు. ముందుగా నేలను ఎంచుకోమని అబ్రాము లోతుకు చెప్పాడు.",
+    "When their flocks needed more space, Abram let Lot choose land first."
+   ],
+   [
+    "art/14.webp",
+    "అబ్రాము లోతును కాపాడాడు. ఒక రాజు రొట్టెలూ ద్రాక్షారసమూ తీసుకొచ్చాడు.",
+    "After Abram rescued Lot, a king brought out bread and wine."
+   ],
+   [
+    "art/15.webp",
+    "అబ్రాము ఆ నక్షత్రాలను లెక్కించగలడా? అంతమంది సంతానం కలుగుతుందని దేవుడు చెప్పాడు.",
+    "Could Abram count the stars? God promised him a family that big."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "promise",
+  "book": 0,
+  "chapter": 16,
+  "end": 24,
+  "te": "నవ్వులు తెచ్చిన బిడ్డ",
+  "en": "A Child Called Laughter",
+  "poster": "art/21.webp",
+  "frames": [
+   [
+    "art/16.webp",
+    "నీటి ఊట దగ్గర దేవదూత హాగరును కలిశాడు. ఆమె బిడ్డ పేరు ఇష్మాయేలు.",
+    "An angel found Hagar at a spring. Her son would be called Ishmael."
+   ],
+   [
+    "art/17.webp",
+    "అబ్రాముకు, శారయికి దేవుడు ఇచ్చిన కొత్త పేర్లు అబ్రాహాము, శారా.",
+    "God gave Abram and Sarai new names, Abraham and Sarah."
+   ],
+   [
+    "art/18.webp",
+    "ముగ్గురు అతిథులు వచ్చారు. కొడుకు పుడతాడని విని శారా నవ్వుకుంది.",
+    "Three visitors arrived. Sarah heard she would have a son and laughed."
+   ],
+   [
+    "art/21.webp",
+    "చివరకు శారా తన బిడ్డను ఎత్తుకుంది. వారతనికి ఇస్సాకు అని పేరు పెట్టారు.",
+    "Sarah held the baby at last. They named him Isaac."
+   ],
+   [
+    "art/22.webp",
+    "కొన్నేళ్లకు కొండపై ఒక పొట్టేలు కనిపించింది. ఇస్సాకు బదులు దాన్ని అబ్రాహాము అర్పించాడు.",
+    "Years later, on a mountain, Abraham saw a ram and gave it in Isaac’s place."
+   ],
+   [
+    "art/24.webp",
+    "ఇస్సాకు పెద్దవాడయ్యాడు. అతన్ని కలిసే ముందు రిబ్కా పది ఒంటెలకు నీళ్లు పోసింది.",
+    "When Isaac was grown, Rebekah watered ten camels. Soon she would meet him."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "brothers",
+  "book": 0,
+  "chapter": 25,
+  "end": 36,
+  "te": "ఇంటికి తిరుగు ప్రయాణం",
+  "en": "The Long Road Home",
+  "poster": "art/28.webp",
+  "frames": [
+   [
+    "art/25.webp",
+    "ఏశావుకు ఆకలి వేసింది. ఒక పూట భోజనానికి తన పెద్దకొడుకు హక్కును యాకోబుకు ఇచ్చాడు.",
+    "Esau was hungry. He traded his birthright to his twin, Jacob, for a meal."
+   ],
+   [
+    "art/27.webp",
+    "యాకోబు తండ్రిని మోసగించి దీవెన పొందాడు. తర్వాత ఇల్లు విడిచి వెళ్లాల్సి వచ్చింది.",
+    "Jacob tricked his father into blessing him. He had to leave home."
+   ],
+   [
+    "art/28.webp",
+    "దారిలో ఒక కల వచ్చింది. దేవదూతలు ఆకాశానికీ భూమికీ మధ్య మెట్లపై నడిచారు.",
+    "On the road he dreamed of angels climbing between earth and heaven."
+   ],
+   [
+    "art/29.webp",
+    "బావి దగ్గర రాహేలును కలిశాడు. ఎన్నో ఏళ్ల తర్వాత తిరుగు ప్రయాణమయ్యాడు.",
+    "He met Rachel by a well. Many years passed before he set out for home."
+   ],
+   [
+    "art/32.webp",
+    "ఏశావుకు ఇంకా కోపం ఉందా? ఆ రాత్రి యాకోబు నది దగ్గర గడిపాడు.",
+    "Would Esau still be angry? Jacob spent a long night beside the river."
+   ],
+   [
+    "art/33.webp",
+    "ఏశావు ఎదురుగా పరుగెత్తుకొచ్చాడు. అన్నదమ్ములు కౌగిలించుకొని ఏడ్చారు.",
+    "Esau ran to meet him. The brothers held each other and wept."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "dreams",
+  "book": 0,
+  "chapter": 37,
+  "end": 41,
+  "te": "కలలు కనే యోసేపు",
+  "en": "Joseph the Dreamer",
+  "poster": "art/37.webp",
+  "frames": [
+   [
+    "art/37.webp",
+    "యోసేపుకు ప్రత్యేకమైన అంగీ ఉంది. అతని కలలు విని అన్నలు అసూయపడ్డారు.",
+    "Joseph had a special robe and big dreams. His brothers were jealous."
+   ],
+   [
+    "art/36.webp",
+    "అన్నలు యోసేపును వర్తకులకు అమ్మేశారు. అతను దూరదేశానికి వెళ్లాడు.",
+    "They sold Joseph to passing traders. He was taken far away."
+   ],
+   [
+    "art/39.webp",
+    "ఐగుప్తులో ఒక ఇంటి బాధ్యతలు చూసుకున్నాడు. అబద్ధపు నింద వల్ల చెరసాలకు వెళ్లాడు.",
+    "In Egypt, Joseph managed a household. A false accusation sent him to prison."
+   ],
+   [
+    "art/40.webp",
+    "దేవుని సహాయంతో ఇద్దరు ఖైదీల కలల అర్థం చెప్పాడు.",
+    "With God’s help he understood the dreams of two prisoners."
+   ],
+   [
+    "art/41.webp",
+    "ఫరోకు ధాన్యం గురించి కల వచ్చింది. కరవు రాబోతోందని యోసేపు చెప్పాడు.",
+    "Then Pharaoh dreamed of grain. Joseph explained that a famine was coming."
+   ],
+   [
+    "art/50.webp",
+    "పంటలు పుష్కలంగా ఉన్నప్పుడే ప్రజల కోసం యోసేపు ధాన్యం దాచడం మొదలుపెట్టాడు.",
+    "Joseph began saving grain while the fields were full. Soon people would need it."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "reunion",
+  "book": 0,
+  "chapter": 42,
+  "end": 50,
+  "te": "మళ్లీ కలిసిన కుటుంబం",
+  "en": "A Family Together Again",
+  "poster": "art/45.webp",
+  "frames": [
+   [
+    "art/42.webp",
+    "యోసేపు అన్నలు ధాన్యం కొనడానికి వచ్చారు. వాళ్లు అతన్ని గుర్తుపట్టలేదు.",
+    "Joseph’s brothers came to buy grain. They didn’t recognize him."
+   ],
+   [
+    "art/43.webp",
+    "మరుసటి సారి బెన్యామీనును తీసుకొచ్చారు. యోసేపు వారికి విందు ఏర్పాటు చేశాడు.",
+    "On their next trip they brought Benjamin. Joseph gave them a feast."
+   ],
+   [
+    "art/44.webp",
+    "బెన్యామీను సంచిలో వెండి గిన్నె దొరికింది. అతని బదులు తాను ఉంటానని యూదా అన్నాడు.",
+    "A silver cup turned up in Benjamin’s sack. Judah offered to stay in his place."
+   ],
+   [
+    "art/45.webp",
+    "యోసేపు ఇక ఆగలేకపోయాడు. తను ఎవరో అన్నలకు చెప్పేశాడు.",
+    "Joseph could hold back no longer. He told his brothers who he was."
+   ],
+   [
+    "art/46.webp",
+    "వారి తండ్రి ఐగుప్తుకు వచ్చాడు. యోసేపు చాలాసేపు తండ్రిని కౌగిలించుకుని ఏడ్చాడు.",
+    "Their father came to Egypt, and Joseph held him for a long, long time."
+   ],
+   [
+    "art/50.webp",
+    "యోసేపు అన్నలతో ప్రేమగా మాట్లాడాడు. వారి కుటుంబాలను చూసుకుంటానని మాటిచ్చాడు.",
+    "Joseph spoke kindly to his brothers. He promised to care for their families."
+   ]
+  ],
+  "ms": 5000
+ },
+ {
+  "id": "exo14",
+  "book": 1,
+  "chapter": 14,
+  "end": 14,
+  "te": "సముద్రంలో దారి",
+  "en": "A path through the sea",
+  "poster": "stories/o2.webp",
+  "frames": [
+   [
+    "covers/EXO.webp",
+    "నది ఒడ్డున బుట్టలో ఉన్న చిన్న మోషేను ఫరో కుమార్తె చూసింది.",
+    "Pharaoh’s daughter found little Moses in a basket by the river."
+   ],
+   [
+    "stories/o2.webp",
+    "పెద్దయ్యాక మోషేకు మండే పొదలో నుంచి దేవుని పిలుపు వినిపించింది.",
+    "Years later, God called him from a burning bush."
+   ],
+   [
+    "stories/o1.webp",
+    "మోషే చెయ్యి చాపగానే సముద్రంలో దారి తెరుచుకుంది. ప్రజలు దాటి వెళ్లారు.",
+    "Moses raised his hand. A path opened through the sea and the people crossed."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "lev19",
+  "book": 2,
+  "chapter": 19,
+  "end": 19,
+  "te": "పొలం అంచున మిగిలిన పంట",
+  "en": "Room at the harvest",
+  "poster": "covers/LEV.webp",
+  "frames": [
+   [
+    "stories/o3.webp",
+    "గుడారం దగ్గర దేవుడు మోషేకు ఒక ముఖ్యమైన ఆజ్ఞ ఇచ్చాడు.",
+    "At the tent, God gave Moses instructions for the people."
+   ],
+   [
+    "covers/LEV.webp",
+    "పంట కోసేటప్పుడు పొలం అంచుల వరకూ కోయవద్దన్నాడు.",
+    "At harvest they were to leave the edges of their fields uncut."
+   ],
+   [
+    "covers/RUT.webp",
+    "పేదలూ, పరదేశులూ కూడా వచ్చి ధాన్యం ఏరుకోవాలి కదా!",
+    "Poor families and strangers could come and gather grain there."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "num9",
+  "book": 3,
+  "chapter": 9,
+  "end": 9,
+  "te": "మేఘం చూపిన దారి",
+  "en": "Following the cloud",
+  "poster": "covers/NUM.webp",
+  "frames": [
+   [
+    "stories/o3.webp",
+    "ఎడారిలో గుడారాన్ని ఒక మేఘం కప్పింది.",
+    "In the wilderness a cloud covered the tent."
+   ],
+   [
+    "covers/NUM.webp",
+    "రాత్రివేళ ఆ మేఘం అగ్నిలా మెరిసింది.",
+    "At night it glowed like fire."
+   ],
+   [
+    "stories/o4.webp",
+    "మేఘం లేస్తే ప్రజలు బయలుదేరేవారు. ఆగితే అక్కడే బస చేసేవారు.",
+    "When it lifted people set out. When it rested they made camp."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "deu6",
+  "book": 4,
+  "chapter": 6,
+  "end": 6,
+  "te": "ఇంట్లోనూ దారిలోనూ",
+  "en": "Along the road",
+  "poster": "stories/o11.webp",
+  "frames": [
+   [
+    "covers/DEU.webp",
+    "కొత్త దేశంలో అడుగు పెట్టబోయే ప్రజలకు మోషే ఒక మాట చెప్పాడు.",
+    "Moses spoke to the people about the land ahead."
+   ],
+   [
+    "stories/o11.webp",
+    "మీ పూర్ణ హృదయంతో దేవుణ్ణి ప్రేమించండి అన్నాడు.",
+    "He asked them to love God with all their heart."
+   ],
+   [
+    "covers/PRO.webp",
+    "ఇంట్లో కూర్చున్నా, దారిలో నడిచినా ఈ మాటలు మీ పిల్లలకు నేర్పండి.",
+    "They could teach their children at home and along the road."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jos6",
+  "book": 5,
+  "chapter": 6,
+  "end": 6,
+  "te": "యెరికో గోడలు",
+  "en": "The walls of Jericho",
+  "poster": "stories/o16.webp",
+  "frames": [
+   [
+    "stories/o5.webp",
+    "యెహోషువ నాయకత్వంలో ప్రజలు యొర్దాను నదిని దాటారు.",
+    "Joshua led the people across the Jordan."
+   ],
+   [
+    "stories/o16.webp",
+    "ఆరు రోజులపాటు రోజుకోసారి యెరికో చుట్టూ తిరిగారు.",
+    "They marched around Jericho once a day for six days."
+   ],
+   [
+    "covers/JOS.webp",
+    "ఏడో రోజు బూరలు మోగాయి. ప్రజలు కేకలు వేయగానే గోడలు కూలాయి.",
+    "On the seventh day trumpets sounded. The people shouted and the walls fell."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jdg4",
+  "book": 6,
+  "chapter": 4,
+  "end": 4,
+  "te": "దెబోరా ధైర్యం",
+  "en": "Deborah takes the lead",
+  "poster": "covers/JDG.webp",
+  "frames": [
+   [
+    "covers/ZEC.webp",
+    "ఖర్జూరపు చెట్టు కింద దెబోరా ప్రజల సమస్యలు వినేది.",
+    "Deborah heard people’s disputes under a palm tree."
+   ],
+   [
+    "covers/JDG.webp",
+    "ఒక రోజు ఆమె బారాకును పిలిచి దేవుని ఆజ్ఞ తెలిపింది.",
+    "She sent for Barak and told him what God had commanded."
+   ],
+   [
+    "covers/DEU.webp",
+    "నువ్వూ వస్తేనే వెళ్తానన్నాడు బారాకు. దెబోరా అతనితో వెళ్లింది.",
+    "Barak wanted her to come with him. Deborah agreed to go."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "rut2",
+  "book": 7,
+  "chapter": 2,
+  "end": 2,
+  "te": "రూతు ఏరిన వెన్నులు",
+  "en": "Ruth gathers grain",
+  "poster": "covers/RUT.webp",
+  "frames": [
+   [
+    "stories/o7.webp",
+    "రూతు తన అత్త నయోమిని ఒంటరిగా వదలకుండా బేత్లెహేముకు వచ్చింది.",
+    "Ruth stayed by Naomi’s side and went with her to Bethlehem."
+   ],
+   [
+    "covers/RUT.webp",
+    "ఇద్దరి కోసం బోయజు పొలంలో ధాన్యం ఏరుకుంది.",
+    "She gathered leftover grain for them in the field of Boaz."
+   ],
+   [
+    "stories/n14.webp",
+    "బోయజు ఆమెకు నీళ్లు, భోజనం ఇచ్చి మరిన్ని వెన్నులు వదలమన్నాడు.",
+    "Boaz offered her food and asked his workers to leave extra grain."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1sa17",
+  "book": 8,
+  "chapter": 17,
+  "end": 17,
+  "te": "దావీదు, గొల్యాతు",
+  "en": "David and Goliath",
+  "poster": "stories/o8.webp",
+  "frames": [
+   [
+    "stories/o15.webp",
+    "గొర్రెలు కాసే దావీదు ఒక రోజు తన అన్నల కోసం ఆహారం తీసుకెళ్లాడు.",
+    "David the shepherd brought food to his brothers."
+   ],
+   [
+    "stories/o8.webp",
+    "గొల్యాతును చూసి సైనికులు భయపడ్డారు. దావీదు దేవుణ్ణి నమ్మాడు.",
+    "The soldiers feared Goliath. David trusted God to help him."
+   ],
+   [
+    "covers/2SA.webp",
+    "దావీదు తన వడిసెలలో చిన్న రాయి పెట్టి గొల్యాతును ఓడించాడు.",
+    "David defeated Goliath with a sling and a stone."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2sa9",
+  "book": 9,
+  "chapter": 9,
+  "end": 9,
+  "te": "రాజు బల్ల దగ్గర ఒక చోటు",
+  "en": "A seat at the king’s table",
+  "poster": "covers/2SA.webp",
+  "frames": [
+   [
+    "covers/1CH.webp",
+    "దావీదు రాజుకు తన స్నేహితుడు యోనాతాను గుర్తుకొచ్చాడు.",
+    "King David remembered his friend Jonathan."
+   ],
+   [
+    "covers/2SA.webp",
+    "అతని కుమారుడు మెఫీబోషెతును రాజభవనానికి పిలిపించాడు.",
+    "He sent for Jonathan’s son Mephibosheth."
+   ],
+   [
+    "stories/n14.webp",
+    "కుటుంబ భూమిని తిరిగిచ్చి, రోజూ తనతో కలిసి భోజనం చేయమన్నాడు.",
+    "David restored the family land and invited him to eat at the king’s table."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1ki3",
+  "book": 10,
+  "chapter": 3,
+  "end": 3,
+  "te": "సొలొమోను కోరిన వరం",
+  "en": "Solomon’s wish",
+  "poster": "stories/o9.webp",
+  "frames": [
+   [
+    "stories/o16.webp",
+    "సొలొమోను రాజుకు ఒక రాత్రి దేవుడు కలలో కనిపించాడు.",
+    "God appeared to King Solomon in a dream."
+   ],
+   [
+    "stories/o9.webp",
+    "నీకు ఏం కావాలని అడిగాడు. సొలొమోను ధనం కోరలేదు.",
+    "God asked what he wanted. Solomon did not ask for wealth."
+   ],
+   [
+    "covers/1KI.webp",
+    "ప్రజలకు న్యాయం చేయడానికి వివేకం కావాలన్నాడు. దేవుడు ఆ వరం ఇచ్చాడు.",
+    "He asked for wisdom to judge fairly, and God granted his request."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2ki5",
+  "book": 11,
+  "chapter": 5,
+  "end": 5,
+  "te": "యొర్దానులో ఏడు మునకలు",
+  "en": "Seven dips in the Jordan",
+  "poster": "covers/DEU.webp",
+  "frames": [
+   [
+    "covers/EXO.webp",
+    "నయమానుకు చర్మవ్యాధి వచ్చింది. ఓ చిన్నారి ఎలీషా గురించి చెప్పింది.",
+    "A young girl told Naaman’s household about the prophet Elisha."
+   ],
+   [
+    "covers/DEU.webp",
+    "యొర్దానులో ఏడుసార్లు మునగమని ప్రవక్త కబురు పంపాడు.",
+    "Elisha sent word for Naaman to wash seven times in the Jordan."
+   ],
+   [
+    "stories/o5.webp",
+    "నయమాను తన సేవకుల మాట విని నదిలో మునిగాడు. అతనికి నయమైంది.",
+    "Naaman listened to his servants, washed and was healed."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1ch16",
+  "book": 12,
+  "chapter": 16,
+  "end": 16,
+  "te": "ఆనంద గీతం",
+  "en": "A song of thanks",
+  "poster": "covers/1CH.webp",
+  "frames": [
+   [
+    "stories/o5.webp",
+    "దావీదు దేవుని నిబంధన మందసం కోసం గుడారం సిద్ధం చేశాడు.",
+    "David prepared a tent for the ark of the covenant."
+   ],
+   [
+    "covers/1CH.webp",
+    "మందసాన్ని అక్కడ ఉంచి వాద్యాలతో పాడేందుకు గాయకులను నియమించాడు.",
+    "He appointed singers to praise God with musical instruments."
+   ],
+   [
+    "covers/2SA.webp",
+    "దేవునికి కృతజ్ఞతలు చెప్పండి. ఆయన చేసిన పనులు అందరికీ తెలియజేయండి!",
+    "Their song called everyone to give thanks and tell of God’s wonderful works."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2ch20",
+  "book": 13,
+  "chapter": 20,
+  "end": 20,
+  "te": "యుద్ధానికి ముందు పాట",
+  "en": "Singing before battle",
+  "poster": "covers/1CH.webp",
+  "frames": [
+   [
+    "covers/2CH.webp",
+    "పెద్ద సైన్యం వస్తోందని విని యెహోషాపాతు దేవుణ్ణి ప్రార్థించాడు.",
+    "When a great army approached, Jehoshaphat prayed for help."
+   ],
+   [
+    "covers/1CH.webp",
+    "మరుసటి రోజు సైన్యం ముందు గాయకులు నడుస్తూ దేవుణ్ణి స్తుతించారు.",
+    "The next morning singers marched ahead of his army, praising God."
+   ],
+   [
+    "covers/ECC.webp",
+    "వాళ్లు చేరుకునేలోపే శత్రువులు ఒకరితో ఒకరు పోరాడారు. దేశానికి శాంతి వచ్చింది.",
+    "The enemies turned against one another. Peace returned."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "ezr3",
+  "book": 14,
+  "chapter": 3,
+  "end": 3,
+  "te": "కొత్త పునాది",
+  "en": "A new foundation",
+  "poster": "covers/HAG.webp",
+  "frames": [
+   [
+    "stories/o11.webp",
+    "చాలా ఏళ్ల తరువాత కుటుంబాలు యెరూషలేముకు తిరిగి వచ్చాయి.",
+    "After many years families returned to Jerusalem."
+   ],
+   [
+    "covers/HAG.webp",
+    "అందరూ కలిసి దేవాలయానికి పునాది వేశారు.",
+    "Together they laid the foundation of the temple."
+   ],
+   [
+    "covers/1KI.webp",
+    "కొందరు సంతోషంతో కేకలు వేశారు. పాత ఆలయాన్ని తలచుకుని పెద్దలు ఏడ్చారు.",
+    "Some shouted for joy. Others remembered the first temple and wept."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "neh3",
+  "book": 15,
+  "chapter": 3,
+  "end": 3,
+  "te": "కలిసి కట్టిన గోడ",
+  "en": "Building side by side",
+  "poster": "covers/NEH.webp",
+  "frames": [
+   [
+    "covers/LAM.webp",
+    "యెరూషలేము గోడలు కూలిపోయాయని విని నెహెమ్యా బాధపడ్డాడు.",
+    "Nehemiah heard that Jerusalem’s walls were broken."
+   ],
+   [
+    "covers/NEH.webp",
+    "పట్టణానికి వచ్చి ఒక్కో కుటుంబానికి ఒక్కో భాగం అప్పగించాడు.",
+    "He came to the city and organized the work in sections."
+   ],
+   [
+    "stories/o16.webp",
+    "స్వర్ణకారులు, వ్యాపారులు, కుటుంబాలు పక్కపక్కనే నిలబడి గోడ కట్టారు.",
+    "Goldsmiths, merchants and families built side by side."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "est5",
+  "book": 16,
+  "chapter": 5,
+  "end": 5,
+  "te": "ఎస్తేరు వేసిన అడుగు",
+  "en": "Esther steps forward",
+  "poster": "stories/o12.webp",
+  "frames": [
+   [
+    "covers/EST.webp",
+    "తన ప్రజలు ప్రమాదంలో ఉన్నారని ఎస్తేరు రాణికి తెలిసింది.",
+    "Queen Esther learned that her people were in danger."
+   ],
+   [
+    "stories/o12.webp",
+    "పిలుపు లేకుండానే ప్రాణాలకు తెగించి రాజు ఎదుట నిలబడింది.",
+    "She risked her life by going to the king without an invitation."
+   ],
+   [
+    "stories/o11.webp",
+    "రాజు బంగారు దండాన్ని చాపాడు. తన ప్రజల కోసం మాట్లాడే అవకాశం వచ్చింది.",
+    "He held out his golden scepter. Now she could speak for her people."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "job2",
+  "book": 17,
+  "chapter": 2,
+  "end": 2,
+  "te": "మాటల్లేని ఓదార్పు",
+  "en": "Seven quiet days",
+  "poster": "covers/JOB.webp",
+  "frames": [
+   [
+    "covers/ECC.webp",
+    "యోబు తనకున్నదంతా కోల్పోయాడు. ఆరోగ్యం కూడా దెబ్బతింది.",
+    "Job lost so much, and then his health failed too."
+   ],
+   [
+    "covers/JOB.webp",
+    "ముగ్గురు స్నేహితులు అతన్ని ఓదార్చడానికి వచ్చారు.",
+    "Three friends came to comfort him."
+   ],
+   [
+    "covers/ZEC.webp",
+    "అతని బాధను చూసి ఏడు రోజులు మౌనంగా పక్కనే కూర్చున్నారు.",
+    "Seeing his deep pain, they sat beside him in silence for seven days."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "psa23",
+  "book": 18,
+  "chapter": 23,
+  "end": 23,
+  "te": "నా కాపరి",
+  "en": "My shepherd",
+  "poster": "stories/o15.webp",
+  "frames": [
+   [
+    "covers/PSA.webp",
+    "దావీదు తన పాటలో దేవుణ్ణి కాపరితో పోల్చాడు.",
+    "In his song David compares the Lord to a shepherd."
+   ],
+   [
+    "stories/o15.webp",
+    "ఆ కాపరి పచ్చిక బయళ్లకు, ప్రశాంతమైన నీళ్ల దగ్గరకు నడిపిస్తాడు.",
+    "The shepherd leads him to green pastures and quiet water."
+   ],
+   [
+    "covers/ECC.webp",
+    "చీకటి లోయలో నడిచినా భయం లేదు. కాపరి పక్కనే ఉన్నాడు.",
+    "Even in the darkest valley he is not alone. His shepherd is near."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "pro15",
+  "book": 19,
+  "chapter": 15,
+  "end": 15,
+  "te": "మెత్తని మాట",
+  "en": "A gentle answer",
+  "poster": "stories/o7.webp",
+  "frames": [
+   [
+    "covers/PRO.webp",
+    "కోపంగా ఉన్నవారికి మనం ఎలా జవాబు ఇవ్వాలి?",
+    "How can we answer someone who is angry?"
+   ],
+   [
+    "stories/o7.webp",
+    "కఠినమైన మాట కోపాన్ని ఇంకా పెంచుతుందని సామెత చెబుతోంది.",
+    "A proverb says harsh words stir up more anger."
+   ],
+   [
+    "covers/HOS.webp",
+    "మెత్తని జవాబు వింటే కోపం చల్లారుతుంది. ఒకసారి ప్రయత్నిద్దామా?",
+    "A gentle answer can turn anger away. Can we try it today?"
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "ecc3",
+  "book": 20,
+  "chapter": 3,
+  "end": 3,
+  "te": "ప్రతిదానికి ఒక సమయం",
+  "en": "A time for everything",
+  "poster": "covers/RUT.webp",
+  "frames": [
+   [
+    "covers/HOS.webp",
+    "విత్తనం నాటడానికి ఒక సమయం ఉంది. పంట కోయడానికి మరో సమయం ఉంది.",
+    "There is a season for planting and one for gathering."
+   ],
+   [
+    "covers/RUT.webp",
+    "ఏడవడానికి, నవ్వడానికి కూడా సమయాలు ఉంటాయి.",
+    "There are times to cry and times to laugh."
+   ],
+   [
+    "covers/ECC.webp",
+    "మారే కాలాల్లో దేవుడు ఇచ్చిన చిన్న సంతోషాలను గమనించమని ఈ గ్రంథం చెబుతుంది.",
+    "Through changing seasons we can enjoy God’s everyday gifts."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "sng2",
+  "book": 21,
+  "chapter": 2,
+  "end": 2,
+  "te": "వసంతం వచ్చింది",
+  "en": "The song of spring",
+  "poster": "covers/HOS.webp",
+  "frames": [
+   [
+    "covers/ZEP.webp",
+    "చలికాలం గడిచింది. వానలు ఆగిపోయాయి.",
+    "Winter has passed and the rains have gone."
+   ],
+   [
+    "covers/HOS.webp",
+    "నేల మీద పూలు పూశాయి. పక్షుల పాటలు వినిపిస్తున్నాయి.",
+    "Flowers appear on the earth. Birds begin to sing."
+   ],
+   [
+    "covers/SNG.webp",
+    "ఈ ప్రేమ గీతంలో ఇద్దరు ప్రియులు వసంత సౌందర్యాన్ని పంచుకుంటారు.",
+    "In this love poem two people share the beauty of spring."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "isa11",
+  "book": 22,
+  "chapter": 11,
+  "end": 11,
+  "te": "తోడేలు, గొర్రెపిల్ల",
+  "en": "A vision of peace",
+  "poster": "covers/ISA.webp",
+  "frames": [
+   [
+    "covers/COL.webp",
+    "నరికిన చెట్టు మొదలు నుంచి కొత్త చిగురు వస్తుందని యెషయా చెప్పాడు.",
+    "Isaiah spoke of a new shoot growing from an old stump."
+   ],
+   [
+    "covers/ISA.webp",
+    "ఒక రోజు తోడేలు, గొర్రెపిల్ల కలిసి ఉంటాయని వర్ణించాడు.",
+    "He pictured a wolf living peacefully beside a lamb."
+   ],
+   [
+    "stories/o15.webp",
+    "ఒక చిన్న బిడ్డ వాటిని నడిపిస్తుంది. అది ఎంత ప్రశాంతమైన దృశ్యం!",
+    "A little child would lead them. Imagine a world that safe!"
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jer18",
+  "book": 23,
+  "chapter": 18,
+  "end": 18,
+  "te": "కుమ్మరి చేతిలో మట్టి",
+  "en": "In the potter’s hands",
+  "poster": "covers/2CO.webp",
+  "frames": [
+   [
+    "covers/JER.webp",
+    "కుమ్మరి ఇంటికి వెళ్లమని దేవుడు యిర్మీయాకు చెప్పాడు.",
+    "God sent Jeremiah to a potter’s house."
+   ],
+   [
+    "covers/2CO.webp",
+    "చక్రం మీద కుండ ఆకారం చెడిపోయింది. కుమ్మరి అదే మట్టితో కొత్త కుండ చేశాడు.",
+    "A pot lost its shape. The potter used the same clay to make another."
+   ],
+   [
+    "stories/o16.webp",
+    "ఆ మట్టిని చూపించి తన ప్రజలు మారడానికి ఉన్న అవకాశం గురించి దేవుడు చెప్పాడు.",
+    "God showed his people they could still change their ways."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "lam3",
+  "book": 24,
+  "chapter": 3,
+  "end": 3,
+  "te": "ప్రతి ఉదయం కొత్త ఆశ",
+  "en": "Morning mercies",
+  "poster": "covers/HAB.webp",
+  "frames": [
+   [
+    "covers/LAM.webp",
+    "యెరూషలేము పాడైపోయింది. ప్రజల బాధను కవి తన పాటలో చెప్పాడు.",
+    "Jerusalem lay in ruins. A poet put his people’s sorrow into words."
+   ],
+   [
+    "covers/HAB.webp",
+    "ఆ బాధలోనే అతనికి దేవుని ప్రేమ గుర్తుకొచ్చింది.",
+    "Even in his sadness he remembered God’s faithful love."
+   ],
+   [
+    "covers/MAL.webp",
+    "ప్రతి ఉదయం దేవుని కనికరం కొత్తగా లభిస్తుందని అతను ఆశపడ్డాడు.",
+    "He found hope in the thought that God’s mercies are new every morning."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "ezk37",
+  "book": 25,
+  "chapter": 37,
+  "end": 37,
+  "te": "ఎండిన ఎముకల లోయ",
+  "en": "A valley comes to life",
+  "poster": "covers/EZK.webp",
+  "frames": [
+   [
+    "covers/OBA.webp",
+    "ఒక దర్శనంలో యెహెజ్కేలు ఎండిన ఎముకలతో నిండిన లోయ చూశాడు.",
+    "Ezekiel saw a valley of dry bones in a vision."
+   ],
+   [
+    "covers/EZK.webp",
+    "దేవుని మాట వినిపించగానే ఎముకలు కలిశాయి. వాటిలో ఊపిరి వచ్చింది.",
+    "At God’s word the bones came together and breath entered them."
+   ],
+   [
+    "stories/o11.webp",
+    "ఆశ కోల్పోయిన తన ప్రజలకు మళ్లీ జీవం ఇస్తానని దేవుడు చూపించాడు.",
+    "God showed people who had lost hope he could give them life again."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "dan6",
+  "book": 26,
+  "chapter": 6,
+  "end": 6,
+  "te": "సింహాల గుహలో దానియేలు",
+  "en": "Daniel and the lions",
+  "poster": "covers/DAN.webp",
+  "frames": [
+   [
+    "stories/o16.webp",
+    "రాజు కొత్త ఆజ్ఞ ఇచ్చినా దానియేలు ఎప్పటిలాగే దేవుణ్ణి ప్రార్థించాడు.",
+    "Daniel went on praying even after the king’s new decree."
+   ],
+   [
+    "covers/DAN.webp",
+    "అతన్ని సింహాల గుహలో వేశారు. దేవుడు దూతను పంపి సింహాల నోళ్లు మూయించాడు.",
+    "In the lions’ den, God sent an angel to shut the lions’ mouths."
+   ],
+   [
+    "covers/MAL.webp",
+    "తెల్లవారగానే రాజు పరుగున వచ్చాడు. దానియేలు క్షేమంగా ఉన్నాడు!",
+    "At dawn the king hurried to the den. Daniel was safe!"
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "hos11",
+  "book": 27,
+  "chapter": 11,
+  "end": 11,
+  "te": "నడక నేర్పిన ప్రేమ",
+  "en": "Learning to walk",
+  "poster": "stories/o15.webp",
+  "frames": [
+   [
+    "covers/PRO.webp",
+    "బిడ్డకు నడక నేర్పించే తల్లిదండ్రుల్ని ఊహించుకోండి.",
+    "Picture a parent teaching a little child to walk."
+   ],
+   [
+    "stories/o15.webp",
+    "ఇశ్రాయేలును అలా చేతుల్లోకి తీసుకున్నానని దేవుడు చెప్పాడు.",
+    "God said he had taken Israel in his arms like that."
+   ],
+   [
+    "covers/HOS.webp",
+    "ప్రజలు దూరంగా వెళ్లినా వారి మీద ఆయనకు కనికరం కలిగింది.",
+    "Even when the people turned away, he felt compassion for them."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jol2",
+  "book": 28,
+  "chapter": 2,
+  "end": 2,
+  "te": "మళ్లీ పచ్చని పొలాలు",
+  "en": "The fields turn green",
+  "poster": "covers/ECC.webp",
+  "frames": [
+   [
+    "covers/JOL.webp",
+    "మిడతల గుంపులు పొలాల్లోని పంటను తినేశాయి.",
+    "Locusts had eaten the crops."
+   ],
+   [
+    "covers/ECC.webp",
+    "హృదయపూర్వకంగా దేవుని దగ్గరకు తిరిగి రమ్మని యోవేలు పిలిచాడు.",
+    "Joel called the people to return to God with all their hearts."
+   ],
+   [
+    "covers/RUT.webp",
+    "మళ్లీ వానలు కురిసి ధాన్యంతో గాదెలు నిండుతాయని ధైర్యం చెప్పాడు.",
+    "He gave them hope for rain and storehouses full of grain again."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "amo5",
+  "book": 29,
+  "chapter": 5,
+  "end": 5,
+  "te": "నదిలా పారే న్యాయం",
+  "en": "Let justice flow",
+  "poster": "stories/o16.webp",
+  "frames": [
+   [
+    "covers/AMO.webp",
+    "ఆమోసు గొర్రెల కాపరి. పేదలకు జరుగుతున్న అన్యాయాన్ని చూసి మాట్లాడాడు.",
+    "Amos spoke up for people treated unfairly."
+   ],
+   [
+    "stories/o16.webp",
+    "పాటలు పాడుతూ పక్కవారికి అన్యాయం చేస్తే ఏమి ప్రయోజనం?",
+    "What good are songs of worship if we mistreat our neighbors?"
+   ],
+   [
+    "stories/o5.webp",
+    "న్యాయం నీళ్లలాగా పారాలని అతను పిలుపునిచ్చాడు.",
+    "Let justice flow like water, he urged."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "oba1",
+  "book": 30,
+  "chapter": 1,
+  "end": 1,
+  "te": "పొరుగువారి కష్టం",
+  "en": "When a neighbor falls",
+  "poster": "covers/LAM.webp",
+  "frames": [
+   [
+    "covers/OBA.webp",
+    "ఎత్తైన కొండల మధ్య ఎదోము ప్రజలు తాము సురక్షితమని అనుకున్నారు.",
+    "The people of Edom felt safe among their high cliffs."
+   ],
+   [
+    "covers/LAM.webp",
+    "యెరూషలేము కష్టంలో ఉన్నప్పుడు వారు సంతోషించారు.",
+    "They celebrated when trouble came to Jerusalem."
+   ],
+   [
+    "stories/o11.webp",
+    "ఇతరుల కష్టాన్ని చూసి నవ్వకూడదని ఓబద్యా హెచ్చరించాడు.",
+    "Obadiah warned against taking pleasure in another’s misfortune."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jon2",
+  "book": 31,
+  "chapter": 2,
+  "end": 2,
+  "te": "చేప కడుపులో ప్రార్థన",
+  "en": "Jonah’s prayer",
+  "poster": "stories/o14.webp",
+  "frames": [
+   [
+    "covers/JON.webp",
+    "నీనెవెకు వెళ్లాల్సిన యోనా ఓడ ఎక్కి వేరే దిశలో బయలుదేరాడు.",
+    "Instead of going to Nineveh, Jonah sailed the other way."
+   ],
+   [
+    "stories/o14.webp",
+    "పెద్ద తుఫాను వచ్చింది. సముద్రంలో పడిన యోనాను ఒక పెద్ద చేప మింగింది.",
+    "A storm came. A great fish swallowed Jonah in the sea."
+   ],
+   [
+    "covers/NAM.webp",
+    "చేప కడుపులో యోనా ప్రార్థించాడు. దేవుడు అతన్ని మళ్లీ ఒడ్డుకు చేర్చాడు.",
+    "Inside the fish Jonah prayed. God brought him back to dry land."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mic6",
+  "book": 32,
+  "chapter": 6,
+  "end": 6,
+  "te": "మన నుంచి ఏం కోరుతున్నారు?",
+  "en": "What does God ask?",
+  "poster": "covers/HAG.webp",
+  "frames": [
+   [
+    "covers/MIC.webp",
+    "దేవుని దగ్గరకు ఏ కానుక తీసుకెళ్లాలని ప్రజలు అడిగారు.",
+    "What gift should we bring to God, the people asked."
+   ],
+   [
+    "covers/HAG.webp",
+    "మీకా వారికి మూడు విషయాలు గుర్తు చేశాడు.",
+    "Micah reminded them of three things."
+   ],
+   [
+    "stories/o7.webp",
+    "న్యాయం చేయాలి. దయను ప్రేమించాలి. దేవునితో వినయంగా నడవాలి.",
+    "Do what is right, love kindness and walk humbly with God."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "nam1",
+  "book": 33,
+  "chapter": 1,
+  "end": 1,
+  "te": "కష్టంలో ఆశ్రయం",
+  "en": "A refuge in trouble",
+  "poster": "covers/MRK.webp",
+  "frames": [
+   [
+    "covers/NAM.webp",
+    "నీనెవె పట్టణం బలంగా కనిపించినా అక్కడ హింస పెరిగింది.",
+    "Nineveh looked strong, but violence filled its streets."
+   ],
+   [
+    "covers/MRK.webp",
+    "దౌర్జన్యం ఎప్పటికీ నిలవదని నహూము చెప్పాడు.",
+    "Nahum warned that cruelty would not last forever."
+   ],
+   [
+    "covers/COL.webp",
+    "కష్టకాలంలో తనను నమ్మినవారికి దేవుడు ఆశ్రయం ఇస్తాడని గుర్తు చేశాడు.",
+    "The Lord is a refuge for those who trust him."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "hab3",
+  "book": 34,
+  "chapter": 3,
+  "end": 3,
+  "te": "పంట లేకున్నా పాట",
+  "en": "A song without a harvest",
+  "poster": "covers/OBA.webp",
+  "frames": [
+   [
+    "covers/HAB.webp",
+    "అన్యాయాన్ని చూసిన హబక్కూకు దేవుణ్ణి ఎన్నో ప్రశ్నలు అడిగాడు.",
+    "Habakkuk brought his questions about injustice to God."
+   ],
+   [
+    "covers/OBA.webp",
+    "పండ్లు లేకున్నా, పొలాల్లో పంట లేకున్నా ఏం చేస్తానని ఆలోచించాడు.",
+    "What if the trees gave no fruit and the fields produced no food?"
+   ],
+   [
+    "covers/ECC.webp",
+    "అలాంటి రోజుల్లో కూడా దేవుడే నా బలం అంటూ పాట పాడాడు.",
+    "Even then, he sang, God would be his strength."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "zep3",
+  "book": 35,
+  "chapter": 3,
+  "end": 3,
+  "te": "సంతోషపు పాట",
+  "en": "A song of delight",
+  "poster": "covers/ZEP.webp",
+  "frames": [
+   [
+    "covers/LAM.webp",
+    "భయంతో ఉన్న యెరూషలేము ప్రజలకు జెఫన్యా శుభవార్త చెప్పాడు.",
+    "Zephaniah brought good news to a frightened city."
+   ],
+   [
+    "covers/ZEP.webp",
+    "భయపడవద్దు. దేవుడు మీ మధ్యనే ఉన్నాడు అన్నాడు.",
+    "Do not be afraid, he told them. God is here among you."
+   ],
+   [
+    "stories/n14.webp",
+    "ఆయన తన ప్రజల్ని చూసి ఆనందంతో పాట పాడతాడని వర్ణించాడు.",
+    "He pictured God singing with delight over his people."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "hag1",
+  "book": 36,
+  "chapter": 1,
+  "end": 1,
+  "te": "పని మళ్లీ మొదలైంది",
+  "en": "A fresh start",
+  "poster": "covers/HAG.webp",
+  "frames": [
+   [
+    "stories/o11.webp",
+    "ప్రజలు తమ ఇళ్లు కట్టుకున్నారు. కానీ దేవాలయం పాడుగానే ఉంది.",
+    "The people rebuilt their homes, but the temple still lay in ruins."
+   ],
+   [
+    "covers/HAG.webp",
+    "మీరు చేస్తున్న పని గురించి ఆలోచించమని హగ్గయి చెప్పాడు.",
+    "Haggai asked them to think about their priorities."
+   ],
+   [
+    "covers/1KI.webp",
+    "నాయకులు, ప్రజలు కలిసి మళ్లీ ఆలయం కట్టడం మొదలుపెట్టారు.",
+    "Leaders and families began rebuilding the temple together."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "zec4",
+  "book": 37,
+  "chapter": 4,
+  "end": 4,
+  "te": "దీపస్తంభం, రెండు చెట్లు",
+  "en": "The lampstand and the trees",
+  "poster": "covers/ZEC.webp",
+  "frames": [
+   [
+    "covers/LEV.webp",
+    "జెకర్యాకు బంగారు దీపస్తంభం దర్శనంలో కనిపించింది.",
+    "Zechariah saw a golden lampstand in a vision."
+   ],
+   [
+    "covers/ZEC.webp",
+    "దాని పక్కనే రెండు ఒలీవ చెట్లు ఉన్నాయి.",
+    "Two olive trees stood beside it."
+   ],
+   [
+    "covers/HAG.webp",
+    "దేవుని ఆత్మ సహాయంతో ఆలయ నిర్మాణం పూర్తవుతుందని ఆయనకు తెలిసింది.",
+    "The temple would be completed through God’s Spirit."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mal4",
+  "book": 38,
+  "chapter": 4,
+  "end": 4,
+  "te": "నీతిసూర్యుడు",
+  "en": "A sunrise of healing",
+  "poster": "stories/o15.webp",
+  "frames": [
+   [
+    "covers/MAL.webp",
+    "మలాకీ రాబోయే రోజును సూర్యోదయంతో పోల్చాడు.",
+    "Malachi compared the coming day to sunrise."
+   ],
+   [
+    "stories/o15.webp",
+    "దేవుణ్ణి గౌరవించేవారికి స్వస్థత తెచ్చే వెలుగు వస్తుందన్నాడు.",
+    "For those who honored God, light would come with healing."
+   ],
+   [
+    "covers/PRO.webp",
+    "తండ్రుల మనసులు పిల్లల వైపు, పిల్లల మనసులు తండ్రుల వైపు తిరుగుతాయి.",
+    "The hearts of parents and children would turn toward each other again."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mat2",
+  "book": 39,
+  "chapter": 2,
+  "end": 2,
+  "te": "నక్షత్రం చూపిన దారి",
+  "en": "The travelers and the star",
+  "poster": "covers/LUK.webp",
+  "frames": [
+   [
+    "covers/MAT.webp",
+    "తూర్పు దేశపు జ్ఞానులు ఒక ప్రత్యేకమైన నక్షత్రాన్ని చూశారు.",
+    "Travelers from the east saw an unusual star."
+   ],
+   [
+    "covers/LUK.webp",
+    "దాన్ని అనుసరించి వెళ్లి చిన్న యేసును, ఆయన తల్లి మరియను చూశారు.",
+    "They followed it and found the child Jesus with his mother Mary."
+   ],
+   [
+    "stories/n14.webp",
+    "బంగారం, సాంబ్రాణి, బోళం కానుకలుగా సమర్పించి మరో దారిలో ఇంటికి వెళ్లారు.",
+    "They offered gold, frankincense and myrrh, then went home by a different road."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mrk4",
+  "book": 40,
+  "chapter": 4,
+  "end": 4,
+  "te": "గాలి ఆగింది!",
+  "en": "A storm grows quiet",
+  "poster": "covers/MRK.webp",
+  "frames": [
+   [
+    "stories/n15.webp",
+    "ఒక సాయంత్రం యేసు శిష్యులతో కలిసి పడవ ఎక్కాడు.",
+    "One evening Jesus and his friends set out across the lake."
+   ],
+   [
+    "covers/MRK.webp",
+    "గాలి విపరీతంగా వీచింది. నీళ్లు పడవలోకి వచ్చాయి. శిష్యులు యేసును లేపారు.",
+    "A storm blew water into the boat. The disciples woke Jesus."
+   ],
+   [
+    "stories/n11.webp",
+    "యేసు గాలిని గద్దించి సముద్రాన్ని శాంతించమన్నాడు. అంతా నిశ్శబ్దమైంది.",
+    "Jesus spoke to the wind and told the waves to be still. The lake grew calm."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "luk10",
+  "book": 41,
+  "chapter": 10,
+  "end": 10,
+  "te": "మంచి సమరయుడు",
+  "en": "The good Samaritan",
+  "poster": "stories/n5.webp",
+  "frames": [
+   [
+    "covers/OBA.webp",
+    "ఒక ప్రయాణికుడు దొంగల చేతిలో గాయపడి దారిలో పడి ఉన్నాడు.",
+    "A traveler lay hurt by the road after an attack."
+   ],
+   [
+    "stories/n5.webp",
+    "ఇద్దరు దాటిపోయారు. ఒక సమరయుడు మాత్రం ఆగి అతని గాయాలకు కట్టు కట్టాడు.",
+    "Two men passed by. A Samaritan stopped to bandage his wounds."
+   ],
+   [
+    "stories/n14.webp",
+    "తన జంతువుపై ఎక్కించి సత్రానికి తీసుకెళ్లాడు. అతనికి పొరుగువాడు ఎవరు?",
+    "He took the traveler to an inn and paid for his care. Who was the neighbor?"
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jhn6",
+  "book": 42,
+  "chapter": 6,
+  "end": 6,
+  "te": "అయిదు రొట్టెలు, రెండు చేపలు",
+  "en": "A boy shares his lunch",
+  "poster": "stories/n4.webp",
+  "frames": [
+   [
+    "stories/n2.webp",
+    "వేలమంది యేసు మాటలు వినడానికి వచ్చారు. అందరికీ ఆకలి వేసింది.",
+    "Thousands came to hear Jesus, and they were hungry."
+   ],
+   [
+    "stories/n4.webp",
+    "ఒక అబ్బాయి దగ్గర అయిదు రొట్టెలు, రెండు చేపలు ఉన్నాయి.",
+    "A boy had five barley loaves and two fish."
+   ],
+   [
+    "stories/n14.webp",
+    "యేసు కృతజ్ఞతలు చెప్పి పంచాడు. అందరూ తిన్నాక పన్నెండు గంపలు మిగిలాయి!",
+    "Jesus gave thanks and shared the food. Twelve baskets were left after everyone ate."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "act2",
+  "book": 43,
+  "chapter": 2,
+  "end": 2,
+  "te": "పెంతెకొస్తు రోజు",
+  "en": "The day of Pentecost",
+  "poster": "covers/ACT.webp",
+  "frames": [
+   [
+    "stories/o16.webp",
+    "శిష్యులంతా ఒక చోట ఉండగా బలమైన గాలి లాంటి శబ్దం వినిపించింది.",
+    "As the disciples gathered they heard a sound like a rushing wind."
+   ],
+   [
+    "covers/ACT.webp",
+    "పరిశుద్ధాత్మతో నిండిన వారు వేర్వేరు భాషల్లో మాట్లాడారు.",
+    "Filled with the Holy Spirit, they spoke in different languages."
+   ],
+   [
+    "stories/n14.webp",
+    "దూర దేశాల నుంచి వచ్చినవారు తమ సొంత భాషల్లో దేవుని గొప్ప పనులు విన్నారు.",
+    "Visitors heard about God’s great deeds in their own languages."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "rom12",
+  "book": 44,
+  "chapter": 12,
+  "end": 12,
+  "te": "ఎన్నో వరాలు, ఒక కుటుంబం",
+  "en": "Many gifts, one family",
+  "poster": "stories/n14.webp",
+  "frames": [
+   [
+    "covers/ROM.webp",
+    "శరీరంలో ప్రతి భాగం చేసే పని వేరని పౌలు రాశాడు.",
+    "Paul wrote that different parts of one body have different jobs."
+   ],
+   [
+    "stories/n14.webp",
+    "అలాగే కొందరు బోధిస్తారు. మరికొందరు సాయం చేస్తారు లేదా ధైర్యం చెబుతారు.",
+    "Some teach, some help and others encourage."
+   ],
+   [
+    "covers/1TH.webp",
+    "ఎదుటివారు సంతోషిస్తే వారితో నవ్వండి. ఏడిస్తే పక్కనే ఉండండి.",
+    "Share the joy of those who rejoice and the sadness of those who weep."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1co13",
+  "book": 45,
+  "chapter": 13,
+  "end": 13,
+  "te": "ప్రేమ ఎలా ఉంటుంది?",
+  "en": "What does love look like?",
+  "poster": "stories/n5.webp",
+  "frames": [
+   [
+    "covers/1CO.webp",
+    "ఎన్నో భాషలు మాట్లాడగలిగినా ప్రేమ లేకపోతే ప్రయోజనం ఏమిటని పౌలు అడిగాడు.",
+    "What good is speaking many languages without love, Paul asked."
+   ],
+   [
+    "stories/n5.webp",
+    "ప్రేమ ఓపిక చూపుతుంది. దయ కలిగి ఉంటుంది. గొప్పలు చెప్పుకోదు.",
+    "Love is patient and kind. It does not boast."
+   ],
+   [
+    "covers/1JN.webp",
+    "విశ్వాసం, నిరీక్షణ, ప్రేమ నిలుస్తాయి. వీటిలో గొప్పది ప్రేమ.",
+    "Faith, hope and love remain. The greatest of these is love."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2co4",
+  "book": 46,
+  "chapter": 4,
+  "end": 4,
+  "te": "మట్టి పాత్రలో వెలుగు",
+  "en": "Treasure in a clay jar",
+  "poster": "covers/2CO.webp",
+  "frames": [
+   [
+    "covers/MAL.webp",
+    "చీకటిలో వెలుగు వెలిగించిన దేవుని గురించి పౌలు రాశాడు.",
+    "Paul wrote of the God who made light shine in darkness."
+   ],
+   [
+    "covers/2CO.webp",
+    "మనలో ఉన్న అమూల్యమైన సందేశాన్ని మట్టి పాత్రలోని నిధితో పోల్చాడు.",
+    "He compared carrying a precious message to holding treasure in a clay jar."
+   ],
+   [
+    "stories/n13.webp",
+    "కష్టాలు వచ్చినప్పుడు కూడా దేవుడు మనల్ని విడిచిపెట్టడని చెప్పాడు.",
+    "Even in trouble, he said, God does not abandon us."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "gal5",
+  "book": 47,
+  "chapter": 5,
+  "end": 5,
+  "te": "ఆత్మ ఫలం",
+  "en": "The fruit of the Spirit",
+  "poster": "stories/n14.webp",
+  "frames": [
+   [
+    "covers/GAL.webp",
+    "చెట్టును చూస్తే దాని పండ్లు గుర్తుకొస్తాయి కదా!",
+    "When we think of a tree we often picture its fruit."
+   ],
+   [
+    "stories/n14.webp",
+    "ఆత్మ నడిపించే జీవితాన్ని పౌలు పండుతో పోల్చాడు.",
+    "Paul used fruit to describe a life guided by the Spirit."
+   ],
+   [
+    "stories/o7.webp",
+    "ప్రేమ, సంతోషం, శాంతి, ఓర్పు, దయ వంటి గుణాలు మనలో కనిపిస్తాయి.",
+    "That fruit includes love, joy, peace, patience and kindness."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "eph6",
+  "book": 48,
+  "chapter": 6,
+  "end": 6,
+  "te": "దేవుని కవచం",
+  "en": "The armor of God",
+  "poster": "stories/n13.webp",
+  "frames": [
+   [
+    "covers/EPH.webp",
+    "మంచి మార్గంలో నిలబడడానికి పౌలు ఒక సైనికుడిని ఉదాహరణగా చూపించాడు.",
+    "Paul used a soldier’s armor to describe standing firm in what is good."
+   ],
+   [
+    "stories/n13.webp",
+    "సత్యాన్ని నడికట్టుతో, విశ్వాసాన్ని డాలుతో పోల్చాడు.",
+    "He compared truth to a belt and faith to a shield."
+   ],
+   [
+    "stories/n2.webp",
+    "శాంతి సందేశం చెప్పడానికి సిద్ధంగా ఉండమని, నిరంతరం ప్రార్థించమని రాశాడు.",
+    "He urged his readers to bring news of peace and keep praying."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "php4",
+  "book": 49,
+  "chapter": 4,
+  "end": 4,
+  "te": "చింత వచ్చినప్పుడు",
+  "en": "When worries come",
+  "poster": "stories/n13.webp",
+  "frames": [
+   [
+    "covers/PHP.webp",
+    "చెరలో ఉన్న పౌలు స్నేహితులకు ఆనందం గురించి ఉత్తరం రాశాడు.",
+    "From prison Paul sent his friends a letter about joy."
+   ],
+   [
+    "stories/n13.webp",
+    "చింత కలిగినప్పుడు కృతజ్ఞతతో దేవునికి మీ అవసరాలు చెప్పండి అన్నాడు.",
+    "When worries come, tell God what you need and give thanks."
+   ],
+   [
+    "covers/ZEP.webp",
+    "దేవుని శాంతి మీ హృదయాలను, ఆలోచనలను కాపాడుతుందని ధైర్యం చెప్పాడు.",
+    "He said God’s peace would guard their hearts and minds."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "col3",
+  "book": 50,
+  "chapter": 3,
+  "end": 3,
+  "te": "దయను ధరించండి",
+  "en": "Put on kindness",
+  "poster": "stories/o7.webp",
+  "frames": [
+   [
+    "covers/COL.webp",
+    "ఉదయాన్నే బట్టలు ఎంచుకున్నట్లు మన ప్రవర్తనను కూడా ఎంచుకోగలం.",
+    "Just as we choose clothes, we can choose how to act."
+   ],
+   [
+    "stories/o7.webp",
+    "దయ, వినయం, ఓర్పు అనే వస్త్రాలు ధరించమని పౌలు రాశాడు.",
+    "Paul pictured kindness, humility and patience as clothes to put on."
+   ],
+   [
+    "stories/n14.webp",
+    "ఒకరినొకరు క్షమించండి. వీటన్నిటినీ ప్రేమతో కలిపి ఉంచండి.",
+    "Forgive one another, he wrote. Love holds it all together."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1th5",
+  "book": 51,
+  "chapter": 5,
+  "end": 5,
+  "te": "ఒకరికొకరు తోడు",
+  "en": "Build each other up",
+  "poster": "stories/n5.webp",
+  "frames": [
+   [
+    "covers/1TH.webp",
+    "పౌలు థెస్సలొనీకలోని స్నేహితులకు ఒక ఉత్తరం పంపాడు.",
+    "Paul sent a letter to his friends in Thessalonica."
+   ],
+   [
+    "stories/n5.webp",
+    "నిరుత్సాహంగా ఉన్నవారికి ధైర్యం చెప్పండి. బలహీనులకు తోడుగా ఉండండి.",
+    "Encourage those who feel discouraged. Stand by the weak."
+   ],
+   [
+    "stories/n14.webp",
+    "అందరితో ఓపికగా ఉండండి. ప్రతిసారీ మంచి చేయడానికి ప్రయత్నించండి.",
+    "Be patient with everyone and always look for a way to do good."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2th3",
+  "book": 52,
+  "chapter": 3,
+  "end": 3,
+  "te": "మేలు చేయడంలో అలసిపోవద్దు",
+  "en": "Keep doing good",
+  "poster": "covers/RUT.webp",
+  "frames": [
+   [
+    "covers/2TH.webp",
+    "పౌలు తన స్నేహితుల మధ్య ఉన్న రోజులు గుర్తు చేశాడు.",
+    "Paul reminded his friends of the time he lived among them."
+   ],
+   [
+    "covers/RUT.webp",
+    "ఎవరికీ భారం కాకుండా రాత్రింబగళ్లు పనిచేశానని రాశాడు.",
+    "He had worked night and day to avoid being a burden."
+   ],
+   [
+    "stories/n14.webp",
+    "నిశ్శబ్దంగా మీ పని చేసుకోండి. మేలు చేయడంలో అలసిపోవద్దు అన్నాడు.",
+    "Work quietly, he wrote, and do not grow tired of doing good."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1ti4",
+  "book": 53,
+  "chapter": 4,
+  "end": 4,
+  "te": "చిన్న వయసులో మంచి మాదిరి",
+  "en": "Young enough to lead",
+  "poster": "covers/PRO.webp",
+  "frames": [
+   [
+    "covers/1TI.webp",
+    "తిమోతి యువకుడు. సంఘంలో అతనికి ఒక ముఖ్యమైన బాధ్యత ఉంది.",
+    "Timothy was young and had an important job in his community."
+   ],
+   [
+    "covers/PRO.webp",
+    "వయసు చిన్నదని ఎవరూ తక్కువగా చూడనివ్వవద్దని పౌలు రాశాడు.",
+    "Paul told him not to let anyone look down on his youth."
+   ],
+   [
+    "stories/n14.webp",
+    "మాటల్లో, ప్రవర్తనలో, ప్రేమలో ఇతరులకు మంచి మాదిరిగా ఉండమన్నాడు.",
+    "His words, actions and love could set an example for others."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2ti1",
+  "book": 54,
+  "chapter": 1,
+  "end": 1,
+  "te": "అమ్మమ్మ నేర్పిన విశ్వాసం",
+  "en": "A family’s faith",
+  "poster": "covers/PRO.webp",
+  "frames": [
+   [
+    "covers/2TI.webp",
+    "తిమోతికి ఉత్తరం రాస్తూ పౌలు అతని కుటుంబాన్ని గుర్తు చేసుకున్నాడు.",
+    "Writing to Timothy, Paul remembered his family."
+   ],
+   [
+    "covers/PRO.webp",
+    "అమ్మమ్మ లోయిలో, తల్లి యునీకేలో ఉన్న విశ్వాసం తిమోతిలోనూ కనిపించింది.",
+    "He saw in Timothy the faith of his grandmother Lois and mother Eunice."
+   ],
+   [
+    "covers/1TI.webp",
+    "భయానికి లొంగకుండా ప్రేమతో, ధైర్యంతో తన వరాన్ని ఉపయోగించమన్నాడు.",
+    "Paul encouraged him to use his gift with courage and love."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "tit3",
+  "book": 55,
+  "chapter": 3,
+  "end": 3,
+  "te": "అందరితో మృదువుగా",
+  "en": "Gentle with everyone",
+  "poster": "stories/n14.webp",
+  "frames": [
+   [
+    "covers/TIT.webp",
+    "క్రేతు దీవిలో ఉన్న తీతుకు పౌలు కొన్ని సూచనలు పంపాడు.",
+    "Paul sent instructions to Titus on the island of Crete."
+   ],
+   [
+    "stories/n14.webp",
+    "గొడవలకు దూరంగా ఉంటూ అందరితో మృదువుగా మాట్లాడమన్నాడు.",
+    "Avoid quarrels and speak gently to everyone."
+   ],
+   [
+    "covers/1TH.webp",
+    "మంచి పనులు చేస్తూ అవసరంలో ఉన్నవారికి సాయం చేయాలి.",
+    "He wanted them to do good work and meet urgent needs."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "phm1",
+  "book": 56,
+  "chapter": 1,
+  "end": 1,
+  "te": "సోదరుడిగా ఆహ్వానం",
+  "en": "Welcome him as a brother",
+  "poster": "covers/PHM.webp",
+  "frames": [
+   [
+    "stories/n13.webp",
+    "చెరలో ఉన్న పౌలుకు ఒనేసిము ఎంతో సాయం చేశాడు.",
+    "Onesimus had been a great help to Paul in prison."
+   ],
+   [
+    "covers/PHM.webp",
+    "అతన్ని తిరిగి పంపుతూ పౌలు ఫిలేమోనుకు ఒక విన్నపం రాశాడు.",
+    "As he sent him back, Paul wrote an appeal to Philemon."
+   ],
+   [
+    "covers/1TH.webp",
+    "నన్ను ఆహ్వానించినట్టే అతన్ని ప్రియమైన సోదరుడిగా ఆహ్వానించు అన్నాడు.",
+    "Welcome him as you would welcome me, as a beloved brother."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "heb6",
+  "book": 57,
+  "chapter": 6,
+  "end": 6,
+  "te": "ఆశ అనే లంగరు",
+  "en": "An anchor of hope",
+  "poster": "covers/HEB.webp",
+  "frames": [
+   [
+    "covers/MRK.webp",
+    "అలలు ఎగసిపడినప్పుడు పడవ కొట్టుకుపోకుండా లంగరు పట్టి ఉంచుతుంది.",
+    "When waves rise, an anchor keeps a boat from drifting away."
+   ],
+   [
+    "covers/HEB.webp",
+    "మన ఆత్మకు నిరీక్షణ కూడా అలాంటి లంగరు అని ఈ పత్రిక చెబుతుంది.",
+    "This letter calls hope a firm anchor for the soul."
+   ],
+   [
+    "stories/n15.webp",
+    "దేవుని వాగ్దానాన్ని నమ్మి ధైర్యంగా ముందుకు సాగవచ్చు.",
+    "God’s promise gives us courage to hold on."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jas2",
+  "book": 58,
+  "chapter": 2,
+  "end": 2,
+  "te": "మాటతో పాటు సహాయం",
+  "en": "Faith in action",
+  "poster": "covers/3JN.webp",
+  "frames": [
+   [
+    "covers/JAS.webp",
+    "ఒకరికి బట్టలు లేవు. తినడానికి ఆహారం కూడా లేదు.",
+    "Imagine someone with no warm clothes or food."
+   ],
+   [
+    "covers/3JN.webp",
+    "వెచ్చగా ఉండండి, కడుపు నింపుకోండి అని చెప్పి పంపితే ప్రయోజనం ఏమిటి?",
+    "What good is simply telling them to keep warm and eat well?"
+   ],
+   [
+    "stories/n14.webp",
+    "అవసరమైనది అందించినప్పుడు మన విశ్వాసం చేతల్లో కనిపిస్తుందని యాకోబు చెప్పాడు.",
+    "James said that giving what is needed puts faith into action."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1pe2",
+  "book": 59,
+  "chapter": 2,
+  "end": 2,
+  "te": "సజీవమైన రాళ్లు",
+  "en": "Living stones",
+  "poster": "covers/HAG.webp",
+  "frames": [
+   [
+    "covers/1PE.webp",
+    "ఇల్లు కట్టాలంటే ఎన్నో రాళ్లు ఒకదానితో ఒకటి కలవాలి.",
+    "Many stones fit together to make a house."
+   ],
+   [
+    "covers/HAG.webp",
+    "విశ్వాసులను పేతురు సజీవమైన రాళ్లతో పోల్చాడు.",
+    "Peter compared believers to living stones."
+   ],
+   [
+    "stories/n14.webp",
+    "క్రీస్తు మూలరాయి. అందరూ కలిసి ఒక ఆధ్యాత్మిక ఇల్లుగా కట్టబడుతున్నారు.",
+    "With Christ as the cornerstone, they were being built into a spiritual home."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2pe1",
+  "book": 60,
+  "chapter": 1,
+  "end": 1,
+  "te": "చీకటిలో దీపం",
+  "en": "A lamp in the dark",
+  "poster": "covers/1SA.webp",
+  "frames": [
+   [
+    "covers/2PE.webp",
+    "ఎత్తైన కొండ మీద యేసు మహిమను చూసిన సంగతిని పేతురు గుర్తుచేశాడు.",
+    "Peter recalled seeing the glory of Jesus on a mountain."
+   ],
+   [
+    "covers/1SA.webp",
+    "ప్రవక్తల మాటను చీకటిలో వెలిగే దీపంతో పోల్చాడు.",
+    "He compared the prophets’ message to a lamp in a dark place."
+   ],
+   [
+    "covers/MAL.webp",
+    "తెల్లవారి వేకువ చుక్క ఉదయించే వరకు ఆ వెలుగుపై శ్రద్ధ పెట్టమన్నాడు.",
+    "Pay attention to that light until dawn and the rising of the morning star."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1jn4",
+  "book": 61,
+  "chapter": 4,
+  "end": 4,
+  "te": "ముందుగా ప్రేమించిన దేవుడు",
+  "en": "Loved first",
+  "poster": "stories/n11.webp",
+  "frames": [
+   [
+    "covers/1JN.webp",
+    "ప్రేమ ఎక్కడి నుంచి వస్తుంది? యోహాను చెప్పిన సమాధానం దేవుని నుంచి.",
+    "Where does love come from? John answers that it comes from God."
+   ],
+   [
+    "stories/n11.webp",
+    "దేవుడు ముందుగా మనల్ని ప్రేమించాడు కాబట్టి మనం ప్రేమించగలం.",
+    "We can love because God loved us first."
+   ],
+   [
+    "stories/n14.webp",
+    "మనకు కనిపించే సోదరులను ప్రేమించడం ద్వారా ఆ ప్రేమను చూపుతాం.",
+    "We show that love in how we treat the people we see every day."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "2jn1",
+  "book": 62,
+  "chapter": 1,
+  "end": 1,
+  "te": "ప్రేమతో నడవడం",
+  "en": "Walking in love",
+  "poster": "covers/2TH.webp",
+  "frames": [
+   [
+    "covers/2JN.webp",
+    "ఒక కుటుంబానికి ప్రేమతో చిన్న ఉత్తరం వచ్చింది.",
+    "A short letter arrived for a woman and her children."
+   ],
+   [
+    "covers/2TH.webp",
+    "సత్యంలో నడుస్తున్న పిల్లలను చూసి ఎంతో సంతోషించానని యోహాను రాశాడు.",
+    "John was glad to find children walking in the truth."
+   ],
+   [
+    "stories/o7.webp",
+    "మొదటి నుంచి విన్న ఆజ్ఞను గుర్తుచేశాడు. మనం ఒకరినొకరు ప్రేమించాలి.",
+    "He reminded them of the command they had heard from the start. Love one another."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "3jn1",
+  "book": 63,
+  "chapter": 1,
+  "end": 1,
+  "te": "అతిథికి ఆతిథ్యం",
+  "en": "A welcome for strangers",
+  "poster": "covers/3JN.webp",
+  "frames": [
+   [
+    "covers/2TH.webp",
+    "దూరప్రాంతాల నుంచి వచ్చిన సోదరులు గాయియును కలిశారు.",
+    "Travelers from far away visited Gaius."
+   ],
+   [
+    "covers/3JN.webp",
+    "పరిచయం లేనివారైనా గాయియు వారిని ప్రేమగా చూసుకున్నాడు.",
+    "Though some were strangers, he cared for them with love."
+   ],
+   [
+    "stories/n14.webp",
+    "ఆ ప్రయాణికులకు సాయం చేసినందుకు యోహాను అతన్ని మెచ్చుకున్నాడు.",
+    "John praised Gaius for helping those travelers on their way."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jud1",
+  "book": 64,
+  "chapter": 1,
+  "end": 1,
+  "te": "సందేహపడేవారిపై దయ",
+  "en": "Mercy for those in doubt",
+  "poster": "covers/1TH.webp",
+  "frames": [
+   [
+    "covers/JUD.webp",
+    "విశ్వాసంలో స్థిరంగా ఉండమని యూదా తన మిత్రులకు రాశాడు.",
+    "Jude wrote to friends about standing firm in faith."
+   ],
+   [
+    "covers/1TH.webp",
+    "కలిసి ప్రార్థిస్తూ దేవుని ప్రేమలో నిలిచి ఉండమన్నాడు.",
+    "He urged them to pray and remain in God’s love."
+   ],
+   [
+    "stories/n14.webp",
+    "సందేహపడేవారిని దూరం పెట్టకుండా వారి మీద దయ చూపమన్నాడు.",
+    "He also asked them to show mercy to people who had doubts."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "rev22",
+  "book": 65,
+  "chapter": 22,
+  "end": 22,
+  "te": "జీవజల నది",
+  "en": "The river of life",
+  "poster": "stories/n16.webp",
+  "frames": [
+   [
+    "covers/REV.webp",
+    "యోహాను దర్శనంలో స్ఫటికంలా మెరిసే ఒక నది కనిపించింది.",
+    "In John’s vision a river sparkled like crystal."
+   ],
+   [
+    "stories/n16.webp",
+    "దాని ఒడ్డున జీవవృక్షం ఉంది. దానికి ప్రతి నెలా పండ్లు కాస్తాయి.",
+    "By the water stood the tree of life, bearing fruit every month."
+   ],
+   [
+    "covers/HOS.webp",
+    "ఆ చెట్టు ఆకులు దేశాల ప్రజలకు స్వస్థతనిస్తాయి.",
+    "Its leaves were for the healing of the nations."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "exo16",
+  "book": 1,
+  "chapter": 16,
+  "end": 16,
+  "te": "ఉదయాన్నే మన్నా",
+  "en": "Bread in the wilderness",
+  "poster": "stories/o4.webp",
+  "frames": [
+   [
+    "covers/OBA.webp",
+    "ఎడారిలో ఉన్న కుటుంబాలకు తినడానికి ఏమీ మిగల్లేదు.",
+    "The families in the desert had run out of food."
+   ],
+   [
+    "stories/o4.webp",
+    "ఉదయం మంచు కరిగాక నేలంతా చిన్న తెల్లని గింజలు కనిపించాయి.",
+    "When the morning dew lifted, tiny flakes covered the ground."
+   ],
+   [
+    "stories/o3.webp",
+    "అది మన్నా. ప్రతి కుటుంబం ఆ రోజుకు సరిపడా ఆహారం సేకరించుకుంది.",
+    "It was manna. Each family gathered enough food for that day."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jdg16",
+  "book": 6,
+  "chapter": 16,
+  "end": 16,
+  "te": "సమ్సోను ఎత్తిన తలుపులు",
+  "en": "Samson and the city gates",
+  "poster": "stories/o6.webp",
+  "frames": [
+   [
+    "stories/o16.webp",
+    "సమ్సోను గాజా పట్టణంలో ఉన్నాడని శత్రువులకు తెలిసింది.",
+    "Samson’s enemies learned that he was in Gaza."
+   ],
+   [
+    "stories/o6.webp",
+    "తెల్లవారితే అతన్ని పట్టుకోవాలని పట్టణ ద్వారం దగ్గర కాపు కాశారు.",
+    "They waited by the city gate, planning to catch him at dawn."
+   ],
+   [
+    "covers/OBA.webp",
+    "అర్ధరాత్రి సమ్సోను ఆ తలుపులనే ఎత్తుకుని కొండపైకి మోసుకెళ్లాడు.",
+    "At midnight Samson lifted the gates and carried them to the top of a hill."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "1ki17",
+  "book": 10,
+  "chapter": 17,
+  "end": 17,
+  "te": "కాకులు తెచ్చిన ఆహారం",
+  "en": "Ravens bring breakfast",
+  "poster": "stories/o10.webp",
+  "frames": [
+   [
+    "covers/OBA.webp",
+    "వానలు ఆగిపోయినప్పుడు ఏలీయా ఒక వాగు పక్కన దాక్కున్నాడు.",
+    "When the rain stopped, Elijah stayed beside a brook."
+   ],
+   [
+    "stories/o10.webp",
+    "ప్రతి ఉదయం, సాయంత్రం కాకులు అతనికి రొట్టె, మాంసం తెచ్చాయి.",
+    "Morning and evening ravens brought him bread and meat."
+   ],
+   [
+    "covers/HOS.webp",
+    "వాగు ఎండిపోయిన తరువాత దేవుడు అతన్ని సారెపతుకు పంపించాడు.",
+    "When the brook dried up, God sent him on to Zarephath."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "dan3",
+  "book": 26,
+  "chapter": 3,
+  "end": 3,
+  "te": "మంటల్లో ముగ్గురు స్నేహితులు",
+  "en": "Three friends in the fire",
+  "poster": "stories/o13.webp",
+  "frames": [
+   [
+    "stories/o16.webp",
+    "బంగారు విగ్రహానికి నమస్కరించడానికి ముగ్గురు స్నేహితులు ఒప్పుకోలేదు.",
+    "Three friends refused to bow to a golden statue."
+   ],
+   [
+    "stories/o13.webp",
+    "రాజు వారిని అగ్ని గుండంలో వేయించాడు. కానీ మంటల్లో నలుగురు నడుస్తూ కనిపించారు!",
+    "The king had them thrown into a furnace. Yet he saw four people walking inside!"
+   ],
+   [
+    "covers/MAL.webp",
+    "ముగ్గురూ బయటకు వచ్చారు. వారి బట్టలకు పొగ వాసన కూడా లేదు.",
+    "The three came out safely. Even their clothes did not smell of smoke."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "luk2",
+  "book": 41,
+  "chapter": 2,
+  "end": 2,
+  "te": "బేత్లెహేములో ఆ రాత్రి",
+  "en": "One night in Bethlehem",
+  "poster": "covers/LUK.webp",
+  "frames": [
+   [
+    "covers/MIC.webp",
+    "మరియ, యోసేపు బేత్లెహేముకు చేరుకున్నారు.",
+    "Mary and Joseph arrived in Bethlehem."
+   ],
+   [
+    "covers/LUK.webp",
+    "అక్కడ మరియకు యేసు జన్మించాడు. ఆమె బిడ్డను పొత్తిగుడ్డల్లో చుట్టి తొట్టిలో ఉంచింది.",
+    "Jesus was born there. Mary wrapped him in cloths and laid him in a manger."
+   ],
+   [
+    "stories/o15.webp",
+    "దూత చెప్పిన శుభవార్త విని గొర్రెల కాపరులు బిడ్డను చూడటానికి వచ్చారు.",
+    "Shepherds heard the angel’s good news and came to see the child."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mat3",
+  "book": 39,
+  "chapter": 3,
+  "end": 3,
+  "te": "యొర్దానులో బాప్తిస్మం",
+  "en": "Baptism in the Jordan",
+  "poster": "stories/n1.webp",
+  "frames": [
+   [
+    "stories/o5.webp",
+    "యోహాను యొర్దాను నది దగ్గర ప్రజలకు బాప్తిస్మం ఇస్తున్నాడు.",
+    "John was baptizing people at the river Jordan."
+   ],
+   [
+    "stories/n1.webp",
+    "యేసు కూడా వచ్చి యోహాను చేత బాప్తిస్మం పొందాడు.",
+    "Jesus came to John and was baptized too."
+   ],
+   [
+    "covers/JUD.webp",
+    "దేవుని ఆత్మ పావురంలా దిగి వచ్చింది. ఆకాశం నుంచి స్వరం వినిపించింది.",
+    "The Spirit of God came down like a dove, and a voice spoke from heaven."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mat5",
+  "book": 39,
+  "chapter": 5,
+  "end": 5,
+  "te": "లోకానికి వెలుగు",
+  "en": "A light for the world",
+  "poster": "covers/1SA.webp",
+  "frames": [
+   [
+    "stories/n2.webp",
+    "కొండమీద కూర్చుని యేసు ప్రజలకు ఒక చిన్న ఉదాహరణ చెప్పాడు.",
+    "On a hillside Jesus gave the people an example."
+   ],
+   [
+    "covers/1SA.webp",
+    "దీపం వెలిగించి బుట్ట కింద పెడతామా? అందరికీ వెలుగు వచ్చేలా పైకి పెడతాం.",
+    "Would you put a lamp under a basket? You lift it up to light the house."
+   ],
+   [
+    "stories/o16.webp",
+    "అలాగే మీరు చేసే మంచి పనులు ఇతరులకు వెలుగునివ్వాలి అన్నాడు.",
+    "In the same way, let your good deeds shine for others to see."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mat14",
+  "book": 39,
+  "chapter": 14,
+  "end": 14,
+  "te": "నీళ్ల మీద నడిచిన పేతురు",
+  "en": "Peter takes a step",
+  "poster": "stories/n3.webp",
+  "frames": [
+   [
+    "covers/MRK.webp",
+    "గాలి బలంగా వీచింది. శిష్యుల పడవ వైపు యేసు నీళ్ల మీద నడుస్తూ వచ్చాడు.",
+    "In a strong wind Jesus walked across the water toward the boat."
+   ],
+   [
+    "stories/n3.webp",
+    "పేతురు కూడా అడుగు వేశాడు. భయపడి మునిగిపోతూ యేసును పిలిచాడు.",
+    "Peter stepped out too. Frightened, he began to sink and cried out."
+   ],
+   [
+    "covers/JHN.webp",
+    "యేసు వెంటనే చెయ్యి చాపి అతన్ని పట్టుకున్నాడు.",
+    "At once Jesus reached out and caught him."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "luk15",
+  "book": 41,
+  "chapter": 15,
+  "end": 15,
+  "te": "ఇంటికి తిరిగొచ్చిన కొడుకు",
+  "en": "The son who came home",
+  "poster": "stories/n6.webp",
+  "frames": [
+   [
+    "covers/2TH.webp",
+    "ఒక తండ్రి చిన్న కొడుకు దూరదేశానికి వెళ్లి తన డబ్బంతా ఖర్చు చేశాడు.",
+    "A younger son went away and spent everything he had."
+   ],
+   [
+    "stories/n6.webp",
+    "తప్పు తెలుసుకుని తిరిగి వచ్చాడు. దూరం నుంచే చూసి తండ్రి పరుగున వెళ్లి కౌగిలించుకున్నాడు.",
+    "Sorry for what he had done, he came home. His father ran to embrace him."
+   ],
+   [
+    "stories/n14.webp",
+    "తప్పిపోయిన నా కొడుకు తిరిగి వచ్చాడని తండ్రి విందు చేశాడు.",
+    "The father gave a feast to celebrate the return of his lost son."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "mat21",
+  "book": 39,
+  "chapter": 21,
+  "end": 21,
+  "te": "ఆకులు పరిచిన దారి",
+  "en": "Palms along the road",
+  "poster": "stories/n7.webp",
+  "frames": [
+   [
+    "stories/o16.webp",
+    "యేసు తన శిష్యులను ఒక గాడిద పిల్లను తీసుకురమ్మన్నాడు.",
+    "Jesus sent his disciples to bring a young donkey."
+   ],
+   [
+    "stories/n7.webp",
+    "ఆయన దాని మీద యెరూషలేములోకి వస్తుండగా ప్రజలు దారిలో కొమ్మలు పరిచారు.",
+    "He rode into Jerusalem as people spread branches along the road."
+   ],
+   [
+    "covers/ZEC.webp",
+    "అందరూ హోసన్నా అంటూ సంతోషంగా ఆయనకు స్వాగతం పలికారు.",
+    "The crowds called out Hosanna and welcomed him with joy."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "luk22",
+  "book": 41,
+  "chapter": 22,
+  "end": 22,
+  "te": "చివరి భోజనం",
+  "en": "The last supper",
+  "poster": "stories/n8.webp",
+  "frames": [
+   [
+    "covers/1CO.webp",
+    "పస్కా పండుగ రోజున యేసు తన శిష్యులతో భోజనానికి కూర్చున్నాడు.",
+    "At Passover Jesus sat down to eat with his disciples."
+   ],
+   [
+    "stories/n8.webp",
+    "రొట్టెను తీసుకుని కృతజ్ఞతలు చెప్పి విరిచి వారికి ఇచ్చాడు.",
+    "He gave thanks, broke bread and shared it with them."
+   ],
+   [
+    "covers/ZEC.webp",
+    "తనను జ్ఞాపకం చేసుకోమని చెప్పాడు. తరువాత అందరూ ఒలీవల కొండకు వెళ్లారు.",
+    "He asked them to remember him. Later they went to the Mount of Olives."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "luk23",
+  "book": 41,
+  "chapter": 23,
+  "end": 23,
+  "te": "సిలువ దగ్గర క్షమాపణ",
+  "en": "Forgiveness at the cross",
+  "poster": "stories/n9.webp",
+  "frames": [
+   [
+    "covers/ZEC.webp",
+    "యేసును సిలువ వేయడానికి సైనికులు తీసుకెళ్లారు.",
+    "Soldiers led Jesus away to be crucified."
+   ],
+   [
+    "stories/n9.webp",
+    "అక్కడ కూడా యేసు తనను బాధించిన వారిని క్షమించమని తండ్రిని ప్రార్థించాడు.",
+    "Even there Jesus asked his Father to forgive those who hurt him."
+   ],
+   [
+    "covers/MAL.webp",
+    "ఆయన మరణించిన తరువాత యోసేపు ఆయన దేహాన్ని సమాధిలో ఉంచాడు.",
+    "After Jesus died, Joseph laid his body in a tomb."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "jhn20",
+  "book": 42,
+  "chapter": 20,
+  "end": 20,
+  "te": "ఖాళీ సమాధి",
+  "en": "The empty tomb",
+  "poster": "stories/n10.webp",
+  "frames": [
+   [
+    "covers/MAL.webp",
+    "తెల్లవారకముందే మరియ సమాధి దగ్గరకు వచ్చింది. రాయి తొలగించి ఉంది.",
+    "Before dawn Mary found that the stone had been moved away."
+   ],
+   [
+    "stories/n10.webp",
+    "ఏడుస్తున్న మరియకు తన పేరుతో పిలిచిన స్వరం వినిపించింది. అది యేసు!",
+    "As she wept someone called her by name. It was Jesus!"
+   ],
+   [
+    "stories/n11.webp",
+    "మరియ వెళ్లి నేను ప్రభువును చూశానని శిష్యులకు చెప్పింది.",
+    "Mary went to the disciples and told them she had seen the Lord."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "act9",
+  "book": 43,
+  "chapter": 9,
+  "end": 9,
+  "te": "దమస్కు దారిలో",
+  "en": "On the road to Damascus",
+  "poster": "stories/n12.webp",
+  "frames": [
+   [
+    "covers/2TH.webp",
+    "సౌలు యేసును అనుసరించే వారిని పట్టుకోడానికి దమస్కుకు వెళ్తున్నాడు.",
+    "Saul was traveling to Damascus to arrest followers of Jesus."
+   ],
+   [
+    "stories/n12.webp",
+    "ఒక్కసారిగా వెలుగు మెరిసింది. యేసు అతనితో మాట్లాడాడు. సౌలుకు కళ్లు కనిపించలేదు.",
+    "Light flashed. Jesus spoke to him, and Saul could no longer see."
+   ],
+   [
+    "covers/1TH.webp",
+    "అననీయ వచ్చి అతని మీద చేతులు ఉంచాడు. సౌలుకు మళ్లీ చూపు వచ్చింది.",
+    "Ananias came and placed his hands on Saul. His sight returned."
+   ]
+  ],
+  "ms": 6000
+ },
+ {
+  "id": "act27",
+  "book": 43,
+  "chapter": 27,
+  "end": 27,
+  "te": "తుఫానులో పౌలు",
+  "en": "Paul in a shipwreck",
+  "poster": "covers/MRK.webp",
+  "frames": [
+   [
+    "stories/n15.webp",
+    "పౌలును రోమాకు తీసుకువెళ్తున్న ఓడ పెద్ద తుఫానులో చిక్కుకుంది.",
+    "A violent storm struck the ship taking Paul to Rome."
+   ],
+   [
+    "covers/MRK.webp",
+    "ఓడ పోయినా అందరూ బతుకుతారని పౌలు ధైర్యం చెప్పాడు.",
+    "Paul encouraged everyone. The ship would be lost, but their lives would be spared."
+   ],
+   [
+    "covers/TIT.webp",
+    "కొందరు ఈది, మరికొందరు పలకలు పట్టుకుని క్షేమంగా ఒడ్డుకు చేరారు.",
+    "Some swam and others held on to planks. Everyone reached shore safely."
+   ]
+  ],
+  "ms": 6000
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {"id":"creation","title":"The Creation","from":1,"to":1,"cover":1,"score":0,"frames":[
+ [51,"Over the dark waters, God spoke.\n“Let there be light.”"],
+ [52,"God made the sky and gathered\nthe waters into seas."],
+ [53,"Dry land appeared. Green shoots grew,\nand trees filled with fruit."],
+ [54,"The sun lit the day. The moon and stars\nshone through the night."],
+ [55,"The seas swam with life, and wings\nfilled the wide, blue sky."],
+ [1,"God made the animals and people.\nHe saw that it was all very good."]]},
+ {"id":"garden","title":"The Garden and the Choice","from":2,"to":5,"cover":2,"score":2,"frames":[
+ [1,"On the seventh day, God rested\nfrom the work of creation."],
+ [2,"A river watered the garden where\nGod put the man to care for it."],
+ [3,"A serpent questioned God’s command.\nThe woman and man ate the fruit."],
+ [53,"They left the garden. Now growing food\nwould mean hard work."],
+ [4,"Cain worked the ground. Abel kept sheep.\nIn anger, Cain took his brother’s life."],
+ [5,"The family grew through many generations.\nOne day, a child named Noah was born."]]},
+ {"id":"ark","title":"Noah and the Rainbow","from":6,"to":9,"cover":9,"score":1,"frames":[
+ [6,"God told Noah to build an ark\nwith rooms inside."],
+ [7,"Animals came in pairs. Noah’s family\nwent inside, and the rain began."],
+ [52,"The water rose higher than the hills.\nThen God sent a wind."],
+ [8,"One evening, a dove came back\nwith a fresh olive leaf!"],
+ [53,"The ground dried. The family and animals\ncould go outside again."],
+ [9,"A rainbow marked God’s promise\nto every living creature."]]},
+ {"id":"stars","title":"As Many as the Stars","from":10,"to":15,"cover":15,"score":2,"frames":[
+ [10,"Noah’s family grew. Their descendants\nsettled in many lands."],
+ [11,"At Babel, people built a tower until\nthey could no longer understand each other."],
+ [12,"God called Abram to leave home.\nHe set out with Sarai and Lot."],
+ [13,"When their flocks needed more space,\nAbram let Lot choose land first."],
+ [14,"After Abram rescued Lot, a king\nbrought out bread and wine."],
+ [15,"Could Abram count the stars? God promised\nhim a family that big."]]},
+ {"id":"promise","title":"A Child Called Laughter","from":16,"to":24,"cover":21,"score":3,"frames":[
+ [16,"An angel found Hagar at a spring.\nHer son would be called Ishmael."],
+ [17,"God gave Abram and Sarai new names,\nAbraham and Sarah."],
+ [18,"Three visitors arrived. Sarah heard\nshe would have a son and laughed."],
+ [21,"Sarah held the baby at last.\nThey named him Isaac."],
+ [22,"Years later, on a mountain, Abraham saw\na ram and gave it in Isaac’s place."],
+ [24,"When Isaac was grown, Rebekah watered\nten camels. Soon she would meet him."]]},
+ {"id":"brothers","title":"The Long Road Home","from":25,"to":36,"cover":28,"score":0,"frames":[
+ [25,"Esau was hungry. He traded his birthright\nto his twin, Jacob, for a meal."],
+ [27,"Jacob tricked his father into blessing him.\nHe had to leave home."],
+ [28,"On the road he dreamed of angels\nclimbing between earth and heaven."],
+ [29,"He met Rachel by a well. Many years passed\nbefore he set out for home."],
+ [32,"Would Esau still be angry? Jacob spent\na long night beside the river."],
+ [33,"Esau ran to meet him. The brothers\nheld each other and wept."]]},
+ {"id":"dreams","title":"Joseph the Dreamer","from":37,"to":41,"cover":37,"score":1,"frames":[
+ [37,"Joseph had a special robe and big dreams.\nHis brothers were jealous."],
+ [36,"They sold Joseph to passing traders.\nHe was taken far away."],
+ [39,"In Egypt, Joseph managed a household.\nA false accusation sent him to prison."],
+ [40,"With God’s help he understood\nthe dreams of two prisoners."],
+ [41,"Then Pharaoh dreamed of grain. Joseph\nexplained that a famine was coming."],
+ [50,"Joseph began saving grain while the fields\nwere full. Soon people would need it."]]},
+ {"id":"reunion","title":"A Family Together Again","from":42,"to":50,"cover":45,"score":3,"frames":[
+ [42,"Joseph’s brothers came to buy grain.\nThey didn’t recognize him."],
+ [43,"On their next trip they brought Benjamin.\nJoseph gave them a feast."],
+ [44,"A silver cup turned up in Benjamin’s sack.\nJudah offered to stay in his place."],
+ [45,"Joseph could hold back no longer.\nHe told his brothers who he was."],
+ [46,"Their father came to Egypt, and Joseph\nheld him for a long, long time."],
+ [50,"Joseph spoke kindly to his brothers.\nHe promised to care for their families."]]}
+]

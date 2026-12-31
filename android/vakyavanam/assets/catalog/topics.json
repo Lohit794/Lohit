@@ -1,0 +1,1804 @@
+[
+ {
+  "te": "ప్రేమ",
+  "en": "Love",
+  "tags": "ప్రేమించు caring love",
+  "poster": "stories/n5.webp",
+  "refs": [
+   [
+    61,
+    4,
+    19
+   ],
+   [
+    45,
+    13,
+    4
+   ],
+   [
+    42,
+    15,
+    12
+   ]
+  ]
+ },
+ {
+  "te": "క్షమ",
+  "en": "Forgiveness",
+  "tags": "కోపం క్షమించు mercy forgive",
+  "poster": "art/33.webp",
+  "refs": [
+   [
+    18,
+    86,
+    5
+   ],
+   [
+    48,
+    4,
+    32
+   ],
+   [
+    50,
+    3,
+    13
+   ]
+  ]
+ },
+ {
+  "te": "ప్రార్థన",
+  "en": "Prayer",
+  "tags": "ప్రార్థించు pray",
+  "poster": "stories/n13.webp",
+  "refs": [
+   [
+    18,
+    145,
+    18
+   ],
+   [
+    39,
+    6,
+    9
+   ],
+   [
+    49,
+    4,
+    6
+   ]
+  ]
+ },
+ {
+  "te": "భయానికి బదులు ధైర్యం",
+  "en": "Facing fear",
+  "tags": "భయం భయము afraid courage",
+  "poster": "stories/o8.webp",
+  "refs": [
+   [
+    18,
+    56,
+    3
+   ],
+   [
+    22,
+    41,
+    10
+   ],
+   [
+    54,
+    1,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "శాంతి",
+  "en": "Peace",
+  "tags": "సమాధానం సమాధానము worry anxiety",
+  "poster": "covers/ECC.webp",
+  "refs": [
+   [
+    18,
+    4,
+    8
+   ],
+   [
+    42,
+    14,
+    27
+   ],
+   [
+    49,
+    4,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "విశ్వాసం",
+  "en": "Faith",
+  "tags": "విశ్వాసము నమ్మకం believe",
+  "poster": "stories/n3.webp",
+  "refs": [
+   [
+    57,
+    11,
+    1
+   ],
+   [
+    44,
+    10,
+    17
+   ],
+   [
+    46,
+    5,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "నిరీక్షణ",
+  "en": "Hope",
+  "tags": "ఆశ ఆశాభావం",
+  "poster": "covers/HEB.webp",
+  "refs": [
+   [
+    24,
+    3,
+    24
+   ],
+   [
+    44,
+    12,
+    12
+   ],
+   [
+    44,
+    15,
+    13
+   ]
+  ]
+ },
+ {
+  "te": "కృతజ్ఞత",
+  "en": "Gratitude",
+  "tags": "కృతజ్ఞతలు స్తుతి thanksgiving thanks",
+  "poster": "covers/1CH.webp",
+  "refs": [
+   [
+    18,
+    100,
+    4
+   ],
+   [
+    50,
+    3,
+    17
+   ],
+   [
+    51,
+    5,
+    18
+   ]
+  ]
+ },
+ {
+  "te": "ఆనందం",
+  "en": "Joy",
+  "tags": "సంతోషం సంతోషము ఆనందము rejoice happiness",
+  "poster": "art/21.webp",
+  "refs": [
+   [
+    18,
+    16,
+    11
+   ],
+   [
+    49,
+    4,
+    4
+   ],
+   [
+    51,
+    5,
+    16
+   ]
+  ]
+ },
+ {
+  "te": "దేవుని దయ",
+  "en": "Grace",
+  "tags": "కృప కరుణ",
+  "poster": "art/15.webp",
+  "refs": [
+   [
+    18,
+    103,
+    8
+   ],
+   [
+    48,
+    2,
+    8
+   ],
+   [
+    57,
+    4,
+    16
+   ]
+  ]
+ },
+ {
+  "te": "స్నేహం",
+  "en": "Friendship",
+  "tags": "స్నేహితులు friends",
+  "poster": "stories/n14.webp",
+  "refs": [
+   [
+    19,
+    17,
+    17
+   ],
+   [
+    20,
+    4,
+    9
+   ],
+   [
+    20,
+    4,
+    10
+   ],
+   [
+    42,
+    15,
+    13
+   ]
+  ]
+ },
+ {
+  "te": "కుటుంబం",
+  "en": "Family",
+  "tags": "ఇల్లు తల్లిదండ్రులు parents",
+  "poster": "art/46.webp",
+  "refs": [
+   [
+    4,
+    6,
+    7
+   ],
+   [
+    18,
+    133,
+    1
+   ],
+   [
+    48,
+    6,
+    1
+   ],
+   [
+    48,
+    6,
+    4
+   ]
+  ]
+ },
+ {
+  "te": "పిల్లలు",
+  "en": "Children",
+  "tags": "బిడ్డలు చిన్నపిల్లలు kids",
+  "poster": "art/48.webp",
+  "refs": [
+   [
+    18,
+    127,
+    3
+   ],
+   [
+    40,
+    10,
+    14
+   ],
+   [
+    40,
+    10,
+    16
+   ]
+  ]
+ },
+ {
+  "te": "వివాహం",
+  "en": "Marriage",
+  "tags": "పెళ్లి భార్య భర్త wedding",
+  "poster": "art/24.webp",
+  "refs": [
+   [
+    0,
+    2,
+    24
+   ],
+   [
+    40,
+    10,
+    9
+   ],
+   [
+    48,
+    5,
+    25
+   ]
+  ]
+ },
+ {
+  "te": "తల్లిదండ్రులను గౌరవించడం",
+  "en": "Honoring parents",
+  "tags": "తల్లి తండ్రి mother father respect",
+  "poster": "stories/o11.webp",
+  "refs": [
+   [
+    1,
+    20,
+    12
+   ],
+   [
+    19,
+    1,
+    8
+   ],
+   [
+    48,
+    6,
+    2
+   ]
+  ]
+ },
+ {
+  "te": "పొరుగువాడు",
+  "en": "Loving our neighbors",
+  "tags": "సమరయుడు samaritan neighbours",
+  "poster": "stories/n5.webp",
+  "refs": [
+   [
+    2,
+    19,
+    18
+   ],
+   [
+    41,
+    10,
+    36
+   ],
+   [
+    41,
+    10,
+    37
+   ],
+   [
+    47,
+    5,
+    14
+   ]
+  ]
+ },
+ {
+  "te": "అవసరంలో సాయం",
+  "en": "Helping others",
+  "tags": "సహాయం పేదలు సేవ poor share",
+  "poster": "covers/RUT.webp",
+  "refs": [
+   [
+    19,
+    19,
+    17
+   ],
+   [
+    41,
+    3,
+    11
+   ],
+   [
+    47,
+    6,
+    2
+   ]
+  ]
+ },
+ {
+  "te": "పంచుకోవడం",
+  "en": "Generosity",
+  "tags": "దానం ఇవ్వడం giving sharing",
+  "poster": "stories/n4.webp",
+  "refs": [
+   [
+    19,
+    11,
+    25
+   ],
+   [
+    43,
+    20,
+    35
+   ],
+   [
+    46,
+    9,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "కరుణ",
+  "en": "Compassion",
+  "tags": "జాలి కనికరం mercy kindness",
+  "poster": "covers/2SA.webp",
+  "refs": [
+   [
+    32,
+    6,
+    8
+   ],
+   [
+    41,
+    6,
+    36
+   ],
+   [
+    50,
+    3,
+    12
+   ]
+  ]
+ },
+ {
+  "te": "నిజాయితీ",
+  "en": "Honesty",
+  "tags": "నిజం సత్యం అబద్ధం truth integrity",
+  "poster": "covers/PRO.webp",
+  "refs": [
+   [
+    19,
+    12,
+    22
+   ],
+   [
+    48,
+    4,
+    25
+   ],
+   [
+    41,
+    16,
+    10
+   ]
+  ]
+ },
+ {
+  "te": "వినయం",
+  "en": "Humility",
+  "tags": "వినయము గర్వం humble pride",
+  "poster": "stories/n8.webp",
+  "refs": [
+   [
+    19,
+    11,
+    2
+   ],
+   [
+    49,
+    2,
+    3
+   ],
+   [
+    58,
+    4,
+    10
+   ]
+  ]
+ },
+ {
+  "te": "సహనం",
+  "en": "Patience",
+  "tags": "ఓపిక ఎదురుచూపు waiting",
+  "poster": "covers/HAG.webp",
+  "refs": [
+   [
+    18,
+    37,
+    7
+   ],
+   [
+    19,
+    14,
+    29
+   ],
+   [
+    58,
+    5,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "కోపం వచ్చినప్పుడు",
+  "en": "Managing anger",
+  "tags": "కోపము angry temper",
+  "poster": "stories/o7.webp",
+  "refs": [
+   [
+    19,
+    15,
+    1
+   ],
+   [
+    58,
+    1,
+    19
+   ],
+   [
+    58,
+    1,
+    20
+   ],
+   [
+    48,
+    4,
+    26
+   ]
+  ]
+ },
+ {
+  "te": "మంచి మాటలు",
+  "en": "Kind words",
+  "tags": "నాలుక మాటలతో speech tongue",
+  "poster": "covers/ZEC.webp",
+  "refs": [
+   [
+    19,
+    16,
+    24
+   ],
+   [
+    19,
+    18,
+    21
+   ],
+   [
+    48,
+    4,
+    29
+   ]
+  ]
+ },
+ {
+  "te": "అసూయ",
+  "en": "Jealousy",
+  "tags": "ఈర్ష్య envy",
+  "poster": "art/37.webp",
+  "refs": [
+   [
+    19,
+    14,
+    30
+   ],
+   [
+    58,
+    3,
+    16
+   ],
+   [
+    47,
+    5,
+    26
+   ]
+  ]
+ },
+ {
+  "te": "ఆందోళన",
+  "en": "Worry and anxiety",
+  "tags": "చింత దిగులు భయం worry stress",
+  "poster": "stories/o10.webp",
+  "refs": [
+   [
+    39,
+    6,
+    26
+   ],
+   [
+    39,
+    6,
+    34
+   ],
+   [
+    59,
+    5,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "దుఃఖంలో ఓదార్పు",
+  "en": "Comfort in grief",
+  "tags": "కన్నీరు బాధ నష్టం శోకం sorrow sadness loss",
+  "poster": "covers/JOB.webp",
+  "refs": [
+   [
+    18,
+    34,
+    18
+   ],
+   [
+    39,
+    5,
+    4
+   ],
+   [
+    65,
+    21,
+    4
+   ]
+  ]
+ },
+ {
+  "te": "ఒంటరితనం",
+  "en": "When you feel alone",
+  "tags": "ఒంటరి lonely loneliness",
+  "poster": "art/16.webp",
+  "refs": [
+   [
+    4,
+    31,
+    8
+   ],
+   [
+    18,
+    27,
+    10
+   ],
+   [
+    39,
+    28,
+    20
+   ]
+  ]
+ },
+ {
+  "te": "కష్టాల్లో బలం",
+  "en": "Strength in trouble",
+  "tags": "సమస్యలు కష్టాలు ధైర్యం troubles challenges",
+  "poster": "covers/MRK.webp",
+  "refs": [
+   [
+    18,
+    46,
+    1
+   ],
+   [
+    22,
+    40,
+    31
+   ],
+   [
+    49,
+    4,
+    13
+   ]
+  ]
+ },
+ {
+  "te": "స్వస్థత",
+  "en": "Healing",
+  "tags": "ఆరోగ్యం అనారోగ్యం sickness health",
+  "poster": "stories/o15.webp",
+  "refs": [
+   [
+    18,
+    147,
+    3
+   ],
+   [
+    23,
+    17,
+    14
+   ],
+   [
+    58,
+    5,
+    16
+   ]
+  ]
+ },
+ {
+  "te": "విశ్రాంతి",
+  "en": "Rest",
+  "tags": "విశ్రాంతిదినము అలసట నిద్ర sabbath sleep",
+  "poster": "art/2.webp",
+  "refs": [
+   [
+    0,
+    2,
+    3
+   ],
+   [
+    39,
+    11,
+    28
+   ],
+   [
+    39,
+    11,
+    29
+   ]
+  ]
+ },
+ {
+  "te": "జ్ఞానం",
+  "en": "Wisdom",
+  "tags": "తెలివి వివేకం understanding",
+  "poster": "stories/o9.webp",
+  "refs": [
+   [
+    19,
+    2,
+    6
+   ],
+   [
+    19,
+    3,
+    5
+   ],
+   [
+    58,
+    1,
+    5
+   ]
+  ]
+ },
+ {
+  "te": "నిర్ణయాలు",
+  "en": "Making decisions",
+  "tags": "మార్గం choices guidance",
+  "poster": "covers/1SA.webp",
+  "refs": [
+   [
+    19,
+    3,
+    6
+   ],
+   [
+    19,
+    15,
+    22
+   ],
+   [
+    18,
+    119,
+    105
+   ]
+  ]
+ },
+ {
+  "te": "చదువు",
+  "en": "Learning",
+  "tags": "విద్య అధ్యయనం school education study",
+  "poster": "covers/PRO.webp",
+  "refs": [
+   [
+    19,
+    1,
+    5
+   ],
+   [
+    19,
+    9,
+    9
+   ],
+   [
+    54,
+    3,
+    16
+   ]
+  ]
+ },
+ {
+  "te": "పని",
+  "en": "Work",
+  "tags": "శ్రమ ఉద్యోగం labor job",
+  "poster": "covers/LEV.webp",
+  "refs": [
+   [
+    0,
+    2,
+    15
+   ],
+   [
+    19,
+    14,
+    23
+   ],
+   [
+    50,
+    3,
+    23
+   ]
+  ]
+ },
+ {
+  "te": "ధనం",
+  "en": "Money",
+  "tags": "డబ్బు సంపద ధనము wealth riches",
+  "poster": "art/44.webp",
+  "refs": [
+   [
+    19,
+    22,
+    1
+   ],
+   [
+    39,
+    6,
+    21
+   ],
+   [
+    53,
+    6,
+    10
+   ],
+   [
+    57,
+    13,
+    5
+   ]
+  ]
+ },
+ {
+  "te": "తృప్తి",
+  "en": "Contentment",
+  "tags": "సంతృప్తి content",
+  "poster": "stories/o4.webp",
+  "refs": [
+   [
+    49,
+    4,
+    11
+   ],
+   [
+    53,
+    6,
+    6
+   ],
+   [
+    53,
+    6,
+    8
+   ]
+  ]
+ },
+ {
+  "te": "సమయం",
+  "en": "Time",
+  "tags": "కాలం కాలము seasons",
+  "poster": "art/15.webp",
+  "refs": [
+   [
+    20,
+    3,
+    1
+   ],
+   [
+    18,
+    90,
+    12
+   ],
+   [
+    48,
+    5,
+    16
+   ]
+  ]
+ },
+ {
+  "te": "నాయకత్వం",
+  "en": "Leadership",
+  "tags": "నాయకుడు సేవ leader serve",
+  "poster": "covers/JDG.webp",
+  "refs": [
+   [
+    40,
+    10,
+    43
+   ],
+   [
+    40,
+    10,
+    45
+   ],
+   [
+    59,
+    5,
+    3
+   ]
+  ]
+ },
+ {
+  "te": "న్యాయం",
+  "en": "Justice",
+  "tags": "న్యాయము నీతి fairness",
+  "poster": "stories/o16.webp",
+  "refs": [
+   [
+    19,
+    31,
+    9
+   ],
+   [
+    22,
+    1,
+    17
+   ],
+   [
+    29,
+    5,
+    24
+   ]
+  ]
+ },
+ {
+  "te": "ఐక్యత",
+  "en": "Unity",
+  "tags": "సమైక్యత కలిసిమెలిసి together",
+  "poster": "covers/1CH.webp",
+  "refs": [
+   [
+    18,
+    133,
+    1
+   ],
+   [
+    48,
+    4,
+    3
+   ],
+   [
+    45,
+    12,
+    27
+   ]
+  ]
+ },
+ {
+  "te": "సమాధానపరచడం",
+  "en": "Making peace",
+  "tags": "కలహం సయోధ్య reconciliation peacemakers",
+  "poster": "art/33.webp",
+  "refs": [
+   [
+    39,
+    5,
+    9
+   ],
+   [
+    44,
+    12,
+    18
+   ],
+   [
+    44,
+    12,
+    21
+   ]
+  ]
+ },
+ {
+  "te": "శత్రువులపై ప్రేమ",
+  "en": "Loving enemies",
+  "tags": "శత్రువులు ద్వేషం enemy hate",
+  "poster": "stories/n9.webp",
+  "refs": [
+   [
+    39,
+    5,
+    44
+   ],
+   [
+    41,
+    6,
+    27
+   ],
+   [
+    44,
+    12,
+    20
+   ]
+  ]
+ },
+ {
+  "te": "శోధన",
+  "en": "Temptation",
+  "tags": "పరీక్ష temptation trial",
+  "poster": "stories/n13.webp",
+  "refs": [
+   [
+    39,
+    26,
+    41
+   ],
+   [
+    45,
+    10,
+    13
+   ],
+   [
+    58,
+    4,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "ఆత్మనిగ్రహం",
+  "en": "Self-control",
+  "tags": "ఆశలు నిగ్రహం discipline",
+  "poster": "covers/ZEC.webp",
+  "refs": [
+   [
+    19,
+    25,
+    28
+   ],
+   [
+    47,
+    5,
+    23
+   ],
+   [
+    54,
+    1,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "పశ్చాత్తాపం",
+  "en": "Repentance",
+  "tags": "మారుమనస్సు ఒప్పుకోలు repent confession",
+  "poster": "stories/n6.webp",
+  "refs": [
+   [
+    18,
+    51,
+    10
+   ],
+   [
+    43,
+    3,
+    19
+   ],
+   [
+    61,
+    1,
+    9
+   ]
+  ]
+ },
+ {
+  "te": "పాపం",
+  "en": "Sin",
+  "tags": "పాపము sins",
+  "poster": "art/3.webp",
+  "refs": [
+   [
+    44,
+    3,
+    23
+   ],
+   [
+    44,
+    6,
+    23
+   ],
+   [
+    61,
+    1,
+    7
+   ]
+  ]
+ },
+ {
+  "te": "రక్షణ",
+  "en": "Salvation",
+  "tags": "రక్షకుడు విమోచన save saved",
+  "poster": "stories/n10.webp",
+  "refs": [
+   [
+    42,
+    3,
+    16
+   ],
+   [
+    43,
+    4,
+    12
+   ],
+   [
+    48,
+    2,
+    8
+   ],
+   [
+    48,
+    2,
+    9
+   ]
+  ]
+ },
+ {
+  "te": "కొత్త జీవితం",
+  "en": "A new beginning",
+  "tags": "జన్మ మార్పు new life change",
+  "poster": "stories/n1.webp",
+  "refs": [
+   [
+    25,
+    36,
+    26
+   ],
+   [
+    46,
+    5,
+    17
+   ],
+   [
+    44,
+    6,
+    4
+   ]
+  ]
+ },
+ {
+  "te": "దేవుని వాక్యం",
+  "en": "God’s word",
+  "tags": "బైబిల్ వాక్యము గ్రంథం scripture bible",
+  "poster": "covers/PRO.webp",
+  "refs": [
+   [
+    18,
+    119,
+    11
+   ],
+   [
+    18,
+    119,
+    105
+   ],
+   [
+    57,
+    4,
+    12
+   ]
+  ]
+ },
+ {
+  "te": "సృష్టి",
+  "en": "Creation",
+  "tags": "ప్రకృతి భూమి ఆకాశం nature earth",
+  "poster": "art/1.webp",
+  "refs": [
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    3
+   ],
+   [
+    0,
+    1,
+    31
+   ],
+   [
+    18,
+    19,
+    1
+   ]
+  ]
+ },
+ {
+  "te": "దేవుని స్వరూపం",
+  "en": "Made in God’s image",
+  "tags": "విలువ identity worth",
+  "poster": "art/2.webp",
+  "refs": [
+   [
+    0,
+    1,
+    27
+   ],
+   [
+    18,
+    139,
+    14
+   ],
+   [
+    48,
+    2,
+    10
+   ]
+  ]
+ },
+ {
+  "te": "నిబంధన",
+  "en": "Covenant",
+  "tags": "వాగ్దానం వాగ్దానాలు promises",
+  "poster": "art/9.webp",
+  "refs": [
+   [
+    0,
+    9,
+    13
+   ],
+   [
+    0,
+    17,
+    7
+   ],
+   [
+    23,
+    31,
+    33
+   ]
+  ]
+ },
+ {
+  "te": "విమోచన",
+  "en": "Deliverance",
+  "tags": "మోషే ఎర్ర సముద్రం moses red sea exodus",
+  "poster": "stories/o1.webp",
+  "refs": [
+   [
+    1,
+    14,
+    14
+   ],
+   [
+    1,
+    14,
+    21
+   ],
+   [
+    1,
+    14,
+    22
+   ],
+   [
+    1,
+    15,
+    2
+   ]
+  ]
+ },
+ {
+  "te": "ఆజ్ఞలు",
+  "en": "Commandments",
+  "tags": "ధర్మశాస్త్రం ఆజ్ఞ law",
+  "poster": "stories/o3.webp",
+  "refs": [
+   [
+    1,
+    20,
+    3
+   ],
+   [
+    39,
+    22,
+    37
+   ],
+   [
+    39,
+    22,
+    38
+   ],
+   [
+    39,
+    22,
+    39
+   ]
+  ]
+ },
+ {
+  "te": "మంచి కాపరి",
+  "en": "The good shepherd",
+  "tags": "గొర్రెలు దావీదు sheep david",
+  "poster": "stories/o15.webp",
+  "refs": [
+   [
+    18,
+    23,
+    1
+   ],
+   [
+    18,
+    23,
+    2
+   ],
+   [
+    42,
+    10,
+    11
+   ],
+   [
+    42,
+    10,
+    14
+   ]
+  ]
+ },
+ {
+  "te": "యేసు జననం",
+  "en": "Jesus is born",
+  "tags": "క్రిస్మస్ క్రీస్తు మరియ christmas birth nativity",
+  "poster": "covers/LUK.webp",
+  "refs": [
+   [
+    41,
+    2,
+    7
+   ],
+   [
+    41,
+    2,
+    10
+   ],
+   [
+    41,
+    2,
+    11
+   ],
+   [
+    41,
+    2,
+    12
+   ]
+  ]
+ },
+ {
+  "te": "బాప్తిస్మం",
+  "en": "Baptism",
+  "tags": "బాప్తిస్మము యొర్దాను jordan",
+  "poster": "stories/n1.webp",
+  "refs": [
+   [
+    39,
+    3,
+    16
+   ],
+   [
+    39,
+    3,
+    17
+   ],
+   [
+    39,
+    28,
+    19
+   ]
+  ]
+ },
+ {
+  "te": "ఉపమానాలు",
+  "en": "Parables",
+  "tags": "ఆవగింజ విత్తనం mustard seed",
+  "poster": "covers/HOS.webp",
+  "refs": [
+   [
+    39,
+    13,
+    31
+   ],
+   [
+    39,
+    13,
+    32
+   ],
+   [
+    39,
+    13,
+    33
+   ]
+  ]
+ },
+ {
+  "te": "అద్భుతాలు",
+  "en": "Miracles",
+  "tags": "తుఫాను గాలి సముద్రం storm wonders",
+  "poster": "covers/MRK.webp",
+  "refs": [
+   [
+    40,
+    4,
+    37
+   ],
+   [
+    40,
+    4,
+    38
+   ],
+   [
+    40,
+    4,
+    39
+   ],
+   [
+    40,
+    4,
+    41
+   ]
+  ]
+ },
+ {
+  "te": "ప్రభువు ప్రార్థన",
+  "en": "The Lord’s Prayer",
+  "tags": "పరలోకము పరలోకమందు our father",
+  "poster": "stories/n13.webp",
+  "refs": [
+   [
+    39,
+    6,
+    9
+   ],
+   [
+    39,
+    6,
+    10
+   ],
+   [
+    39,
+    6,
+    11
+   ],
+   [
+    39,
+    6,
+    12
+   ],
+   [
+    39,
+    6,
+    13
+   ]
+  ]
+ },
+ {
+  "te": "కొండమీది ప్రసంగం",
+  "en": "Sermon on the Mount",
+  "tags": "ధన్యులు ఆశీర్వాదాలు beatitudes blessings",
+  "poster": "stories/n2.webp",
+  "refs": [
+   [
+    39,
+    5,
+    3
+   ],
+   [
+    39,
+    5,
+    4
+   ],
+   [
+    39,
+    5,
+    5
+   ],
+   [
+    39,
+    5,
+    6
+   ],
+   [
+    39,
+    5,
+    7
+   ],
+   [
+    39,
+    5,
+    8
+   ],
+   [
+    39,
+    5,
+    9
+   ]
+  ]
+ },
+ {
+  "te": "శిష్యత్వం",
+  "en": "Following Jesus",
+  "tags": "శిష్యులు అనుసరించు discipleship disciples",
+  "poster": "stories/n3.webp",
+  "refs": [
+   [
+    39,
+    4,
+    19
+   ],
+   [
+    41,
+    9,
+    23
+   ],
+   [
+    42,
+    13,
+    35
+   ]
+  ]
+ },
+ {
+  "te": "చివరి భోజనం",
+  "en": "The last supper",
+  "tags": "రొట్టె ద్రాక్షారసం communion bread",
+  "poster": "stories/n8.webp",
+  "refs": [
+   [
+    41,
+    22,
+    14
+   ],
+   [
+    41,
+    22,
+    19
+   ],
+   [
+    41,
+    22,
+    20
+   ]
+  ]
+ },
+ {
+  "te": "సిలువ",
+  "en": "The cross",
+  "tags": "గుడ్ ఫ్రైడే crucifixion good friday",
+  "poster": "stories/n9.webp",
+  "refs": [
+   [
+    41,
+    23,
+    33
+   ],
+   [
+    41,
+    23,
+    34
+   ],
+   [
+    41,
+    23,
+    46
+   ]
+  ]
+ },
+ {
+  "te": "పునరుత్థానం",
+  "en": "Resurrection",
+  "tags": "ఈస్టర్ సమాధి easter risen",
+  "poster": "stories/n10.webp",
+  "refs": [
+   [
+    41,
+    24,
+    5
+   ],
+   [
+    41,
+    24,
+    6
+   ],
+   [
+    39,
+    28,
+    7
+   ],
+   [
+    42,
+    20,
+    18
+   ]
+  ]
+ },
+ {
+  "te": "పరిశుద్ధాత్మ",
+  "en": "The Holy Spirit",
+  "tags": "పరిశుద్ధ ఆత్మ పెంతెకొస్తు pentecost",
+  "poster": "covers/ACT.webp",
+  "refs": [
+   [
+    42,
+    14,
+    26
+   ],
+   [
+    43,
+    2,
+    2
+   ],
+   [
+    43,
+    2,
+    4
+   ]
+  ]
+ },
+ {
+  "te": "ఆత్మ ఫలం",
+  "en": "Fruit of the Spirit",
+  "tags": "ఫలము ప్రేమ సంతోషం సమాధానం patience",
+  "poster": "covers/HOS.webp",
+  "refs": [
+   [
+    47,
+    5,
+    22
+   ],
+   [
+    47,
+    5,
+    23
+   ],
+   [
+    47,
+    5,
+    25
+   ]
+  ]
+ },
+ {
+  "te": "సంఘం",
+  "en": "The church",
+  "tags": "సహవాసం ప్రార్థనా మందిరం fellowship",
+  "poster": "stories/n14.webp",
+  "refs": [
+   [
+    43,
+    2,
+    42
+   ],
+   [
+    43,
+    2,
+    44
+   ],
+   [
+    43,
+    2,
+    47
+   ]
+  ]
+ },
+ {
+  "te": "సువార్త",
+  "en": "Good news",
+  "tags": "ప్రకటన సాక్ష్యం gospel mission",
+  "poster": "stories/n12.webp",
+  "refs": [
+   [
+    40,
+    1,
+    15
+   ],
+   [
+    44,
+    1,
+    16
+   ],
+   [
+    40,
+    16,
+    15
+   ]
+  ]
+ },
+ {
+  "te": "స్తుతి పాటలు",
+  "en": "Songs of praise",
+  "tags": "సంగీతం కీర్తనలు ఆరాధన praise music worship",
+  "poster": "covers/1CH.webp",
+  "refs": [
+   [
+    18,
+    95,
+    1
+   ],
+   [
+    18,
+    100,
+    2
+   ],
+   [
+    18,
+    150,
+    6
+   ]
+  ]
+ },
+ {
+  "te": "దేవుని రాజ్యం",
+  "en": "God’s kingdom",
+  "tags": "పరలోకం స్వర్గం kingdom of heaven",
+  "poster": "stories/o16.webp",
+  "refs": [
+   [
+    39,
+    6,
+    33
+   ],
+   [
+    41,
+    17,
+    20
+   ],
+   [
+    41,
+    17,
+    21
+   ]
+  ]
+ },
+ {
+  "te": "నిత్యజీవం",
+  "en": "Eternal life",
+  "tags": "శాశ్వతం మరణం eternity death",
+  "poster": "stories/n11.webp",
+  "refs": [
+   [
+    42,
+    11,
+    25
+   ],
+   [
+    42,
+    14,
+    2
+   ],
+   [
+    42,
+    17,
+    3
+   ]
+  ]
+ },
+ {
+  "te": "కొత్త ఆకాశం, కొత్త భూమి",
+  "en": "All things new",
+  "tags": "ప్రకటన పరలోకం new heaven revelation",
+  "poster": "stories/n16.webp",
+  "refs": [
+   [
+    65,
+    21,
+    1
+   ],
+   [
+    65,
+    21,
+    4
+   ],
+   [
+    65,
+    21,
+    5
+   ],
+   [
+    65,
+    22,
+    1
+   ]
+  ]
+ }
+]

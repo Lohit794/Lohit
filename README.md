@@ -1,6 +1,6 @@
 # Lohit Studios
 
-I build Android apps, games and bilingual tools in Telugu and English. This repository collects 15 projects. Each folder has its own source, setup guide and dependencies.
+I build Android apps, games and bilingual tools in Telugu and English. This repository collects 16 projects. Each folder has its own source, setup guide and dependencies.
 
 [Visit my portfolio](https://lohit.daintytrillium128.chatgpt.site) · [Try freeify on Android](https://lohit.daintytrillium128.chatgpt.site/projects/freeify) · [Play Vows in your browser](https://lohit.daintytrillium128.chatgpt.site/play/vows) · [Run the checks](#local-checks)
 
@@ -13,12 +13,15 @@ I build Android apps, games and bilingual tools in Telugu and English. This repo
 
 | Project | What to try | Built with |
 | --- | --- | --- |
+| [Vakyavanam · వాక్యవనం](android/vakyavanam) | Read or listen to all 1,189 Bible chapters offline in Telugu or English. Explore 88 short films and 74 topics. | Java, ONNX Runtime, Python |
 | [Scout](android/scout) | Compare prices in India, find free alternatives to paid apps and troubleshoot your phone. | Java, JavaScript |
 | [JobBell](android/jobbell) | Track Indian job and exam deadlines, set reminders and ask questions offline in English or Telugu. | Java, JavaScript, Python |
 | [Lohit AI](android/lohit-ai) | Chat offline with Qwen3, save notes and try English or Telugu voice input. Optional image and video generation uses Agnes. | Java, C++, JavaScript, Python |
 | [freeify](android/freeify) | Switch live channels with a swipe, try Data Saver and filter the guide for Telugu. | Java, Media3, JavaScript |
 | [Glide](android/glide) | Launch an app in Telugu or English and preview screen actions. The local language model is optional. | Java, C++, JNI |
 | [Freefall Flow](android/freefall-flow) | Explore voice input, the quick launcher and a dry run of an accessibility task. [Upstream credits](android/freefall-flow/NOTICE.md) | Kotlin, Java |
+
+**Vakyavanam 2.0** · [Signed APK · 222.4 MB](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=vakyavanam&file=2c30e5ac-4868-4ea6-86ac-66766f632eaa) · [Full source ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=vakyavanam&file=9252cc43-cd41-405c-b1ac-089b96422165) · [Telugu preview](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=vakyavanam&file=c0333c97-bb6a-4c6a-aa93-da2a3a722cd4) · [Project page](https://lohit.daintytrillium128.chatgpt.site/projects/vakyavanam)
 
 **Scout 1.0** · [Signed APK](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=scout&file=6dbf46d8-0250-47d7-a349-51628a4484ce) · [Source ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=scout&file=152a5907-68f7-4236-9b05-fad2eab7d2dc) · [Project page](https://lohit.daintytrillium128.chatgpt.site/projects/scout)
 
@@ -60,7 +63,7 @@ python3 android/freeify/restore_assets.py
 python3 tools/check.py
 ```
 
-The optional restore step downloads and verifies the freeify source release. Without it, the runner skips the catalog check. The remaining checks cover Scout search and price comparisons, Glide and Freefall launcher logic, simulated YouTube approvals, Breaktide game logic, Trench Run syntax and the Vows build. No live account or phone is required. The web apps, Driftline and Lohit AI have their own setup and test commands.
+The optional restore step downloads and verifies the freeify source release. Without it, the runner skips the catalog check. The remaining checks cover the Vakyavanam story and topic catalogues, Scout search and price comparisons, Glide and Freefall launcher logic, simulated YouTube approvals, Breaktide game logic, Trench Run syntax and the Vows build. No live account or phone is required. The web apps, Driftline and Lohit AI have their own setup and test commands.
 
 ## Source and privacy
 

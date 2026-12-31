@@ -1,0 +1,11 @@
+Telugu speech in Vakyavanam
+The female and male voices use Indic Tiny TTS Telugu by Sulabh Katiyar. The unmodified model weights are in assets/telugu. The female narration for the films was paced for each scene and levelled. The local Android scripture reader uses the same model.
+https://huggingface.co/sulabhkatiyar/indic-tiny-tts-telugu
+Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Training data from AI4Bharat Rasa. Praveen Srinivasa Varadhan, Ashwin Sankar, Giri Raju and Mitesh M. Khapra, Rasa: Building Expressive Speech Synthesis Systems for Indian Languages in Low-resource Settings, INTERSPEECH 2024.
+https://huggingface.co/datasets/ai4bharat/Rasa
+
+Vocos mel 24 kHz from charactr. The original model license and training notes are in assets/telugu/LICENSE.md.
+ONNX Runtime Android 1.31.0 by Microsoft. See onnx.txt and onnx-third-party.txt.
