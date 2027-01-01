@@ -1,6 +1,6 @@
 # Lohit Studios
 
-I build Android apps, games and bilingual tools in Telugu and English. This repository collects 16 projects. Each folder has its own source, setup guide and dependencies.
+I build Android apps, games and bilingual tools in Telugu and English. This repository collects 17 projects. Each folder has its own source, setup guide and dependencies.
 
 [Visit my portfolio](https://lohit.daintytrillium128.chatgpt.site) · [Try freeify on Android](https://lohit.daintytrillium128.chatgpt.site/projects/freeify) · [Play Vows in your browser](https://lohit.daintytrillium128.chatgpt.site/play/vows) · [Run the checks](#local-checks)
 
@@ -13,6 +13,7 @@ I build Android apps, games and bilingual tools in Telugu and English. This repo
 
 | Project | What to try | Built with |
 | --- | --- | --- |
+| [Bankstride](android/bankstride) | [Try a 20-minute lesson](https://lohit.daintytrillium128.chatgpt.site/play/bankstride), practise mental maths and retry missed questions in a 30-day bank exam plan. | Java, JavaScript, WebView |
 | [Vakyavanam · వాక్యవనం](android/vakyavanam) | Read or listen to all 1,189 Bible chapters offline in Telugu or English. Explore 88 short films and 74 topics. | Java, ONNX Runtime, Python |
 | [Scout](android/scout) | Compare prices in India, find free alternatives to paid apps and troubleshoot your phone. | Java, JavaScript |
 | [JobBell](android/jobbell) | Track Indian job and exam deadlines, set reminders and ask questions offline in English or Telugu. | Java, JavaScript, Python |
@@ -20,6 +21,8 @@ I build Android apps, games and bilingual tools in Telugu and English. This repo
 | [freeify](android/freeify) | Switch live channels with a swipe, try Data Saver and filter the guide for Telugu. | Java, Media3, JavaScript |
 | [Glide](android/glide) | Launch an app in Telugu or English and preview screen actions. The local language model is optional. | Java, C++, JNI |
 | [Freefall Flow](android/freefall-flow) | Explore voice input, the quick launcher and a dry run of an accessibility task. [Upstream credits](android/freefall-flow/NOTICE.md) | Kotlin, Java |
+
+**Bankstride 1.0.1** · [Signed APK](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=bankstride&file=33f37376-c1d0-40bc-a549-2be6a650d905) · [30-day guide](android/bankstride/docs/Bankstride-30-Day-Guide.pdf) · [Source ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=bankstride&file=eae80b3e-57f8-4821-a194-5d79e7b35646) · [Project page](https://lohit.daintytrillium128.chatgpt.site/projects/bankstride)
 
 **Vakyavanam 2.0** · [Signed APK · 222.4 MB](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=vakyavanam&file=2c30e5ac-4868-4ea6-86ac-66766f632eaa) · [Full source ZIP](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=vakyavanam&file=9252cc43-cd41-405c-b1ac-089b96422165) · [Telugu preview](https://lohit.daintytrillium128.chatgpt.site/api/projects/file?project=vakyavanam&file=c0333c97-bb6a-4c6a-aa93-da2a3a722cd4) · [Project page](https://lohit.daintytrillium128.chatgpt.site/projects/vakyavanam)
 
@@ -63,7 +66,7 @@ python3 android/freeify/restore_assets.py
 python3 tools/check.py
 ```
 
-The optional restore step downloads and verifies the freeify source release. Without it, the runner skips the catalog check. The remaining checks cover the Vakyavanam story and topic catalogues, Scout search and price comparisons, Glide and Freefall launcher logic, simulated YouTube approvals, Breaktide game logic, Trench Run syntax and the Vows build. No live account or phone is required. The web apps, Driftline and Lohit AI have their own setup and test commands.
+The optional restore step downloads and verifies the freeify source release. Without it, the runner skips the catalog check. The remaining checks cover Bankstride drills, marking and streaks, the Vakyavanam story and topic catalogues, Scout search and price comparisons, Glide and Freefall launcher logic, simulated YouTube approvals, Breaktide game logic, Trench Run syntax and the Vows build. No live account or phone is required. The web apps, Driftline and Lohit AI have their own setup and test commands.
 
 ## Source and privacy
 

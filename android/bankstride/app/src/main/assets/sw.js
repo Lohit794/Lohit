@@ -1,0 +1,5 @@
+const version='bankstride-v3',resources=['./','./index.html','./design.css','./extra.js','./icons.js','./course.js','./items.js','./app.js','./study.webp','./fonts/400Regular.woff','./fonts/700Bold.woff','./app.webmanifest','./mark.svg','./app-192.png','./app-512.png'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(version).then(c=>c.addAll(resources)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('bankstride-')&&k!==version).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(u.origin!==location.origin||e.request.method!=='GET'||u.pathname.includes('/_'))return;
+ e.respondWith(fetch(e.request).then(r=>{if(r.ok&&resources.includes('.'+u.pathname)&&!r.redirected){const copy=r.clone();caches.open(version).then(c=>c.put(e.request,copy))}return r}).catch(async()=>await caches.match(e.request,{ignoreSearch:true})||(e.request.mode==='navigate'?await caches.match('./index.html'):Response.error())))})
